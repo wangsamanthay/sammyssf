@@ -364,6 +364,75 @@ function fixDaysInObject(obj) {
 console.log("\u{1f4c5} Checking day-of-week labels...");
 data = fixDaysInObject(data);
 
+// DATE RANGE VALIDATION - remove events with dates outside this week
+function validateDateRange(items, start, end) {
+  const months = { Jan:0, Feb:1, Mar:2, Apr:3, May:4, Jun:5, Jul:6, Aug:7, Sep:8, Oct:9, Nov:10, Dec:11 };
+  const year = end.getFullYear();
+  const removed = [];
+  const valid = items.filter(p => {
+    if (!p.w && !p.when) return true;
+    const dateStr = p.w || p.when || "";
+    const dateMatches = [...dateStr.matchAll(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{1,2})\b/g)];
+    if (dateMatches.length === 0) return true;
+    let inRange = false;
+    for (const m of dateMatches) {
+      const mon = months[m[1]];
+      const day = parseInt(m[2]);
+      const eventDate = new Date(year, mon, day);
+      // 1-day buffer on each side
+      const bufStart = new Date(start); bufStart.setDate(bufStart.getDate() - 1);
+      const bufEnd = new Date(end); bufEnd.setDate(bufEnd.getDate() + 1);
+      if (eventDate >= bufStart && eventDate <= bufEnd) inRange = true;
+    }
+    if (!inRange) {
+      removed.push(p.t || p.teams || "unknown");
+      return false;
+    }
+    return true;
+  });
+  return { valid, removed };
+}
+
+console.log("\u{1f4c5} Validating event dates are within " + dateRange + "...");
+{
+  const { valid, removed } = validateDateRange(data.picks || [], weekStart, weekEnd);
+  if (removed.length > 0) {
+    console.log("  \u26a0\ufe0f  Removed " + removed.length + " picks with out-of-range dates:");
+    removed.forEach(t => console.log("    - " + t));
+    data.picks = valid;
+    // Re-assign hero if it was removed
+    if (data.picks.length > 0 && !data.picks.some(p => p.hero)) {
+      data.picks[0].hero = true;
+      console.log("  \u{1f451} New hero: " + data.picks[0].t);
+    }
+  } else {
+    console.log("  \u2705 All pick dates in range");
+  }
+}
+// Also validate concerts
+if (data.concerts) {
+  const { valid, removed } = validateDateRange(data.concerts, weekStart, weekEnd);
+  if (removed.length > 0) {
+    console.log("  \u26a0\ufe0f  Removed " + removed.length + " concerts with out-of-range dates");
+    data.concerts = valid;
+  }
+}
+// Validate sports game dates
+if (data.sports) {
+  for (const section of data.sports) {
+    if (section.games) {
+      const { valid, removed } = validateDateRange(section.games, weekStart, weekEnd);
+      if (removed.length > 0) {
+        console.log("  \u26a0\ufe0f  Removed " + removed.length + " sports games with out-of-range dates from " + section.section);
+        section.games = valid;
+      }
+    }
+  }
+  // Remove empty sports sections
+  data.sports = data.sports.filter(s => !s.games || s.games.length > 0);
+}
+
+
 // STRIP EM DASHES AND EN DASHES (use commas/hyphens instead)
 function stripDashes(obj) {
   if (typeof obj === "string") return obj.replace(/—/g, ", ").replace(/–/g, "-");
