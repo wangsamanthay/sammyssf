@@ -4,22 +4,6 @@
   "editorialHook": "San Francisco is slipping into its coziest, most magical mode this week, with twinkling lights coming on all over the city just in time for Thanksgiving.",
   "picks": [
     {
-      "t": "Golden State Valkyries Championship Parade",
-      "w": "Thu Nov 26 · 12:00 PM",
-      "d": "Your Valkyries are CHAMPIONS and San Francisco is throwing them the party they deserve. Line up along the Embarcadero starting at 9am and cheer your heart out as the parade rolls from the Ferry Building toward Oracle Park. This is a once-in-a-generation moment for Bay Area basketball - do not miss it.",
-      "cats": "sports",
-      "price": "free",
-      "badge": "Free",
-      "tags": [
-        "Free",
-        "Sports",
-        "Historic"
-      ],
-      "hero": true,
-      "score": 15,
-      "img": "https://cdn.warriors.com/w_images/2026-w-finals-clouds.jpg"
-    },
-    {
       "t": "Lightscape at SF Botanical Garden - Opening Night",
       "w": "Fri Nov 20 · 5:00 PM",
       "d": "One million lights transform Golden Gate Park into a glowing winter wonderland tonight - and every night through January. Walk a one-mile trail through luminous art installations, optical illusions, and all-new color and sound experiences woven through the garden's ancient trees. Grab tickets fast because weekend slots sell out early.",
@@ -31,7 +15,7 @@
         "Opening Week",
         "Date Night"
       ],
-      "hero": false,
+      "hero": true,
       "score": 11
     },
     {
@@ -374,20 +358,7 @@
           "when": "Wed Nov 25\n7:00 PM",
           "price": "Check chasecenter.com"
         }
-      ],
-      "note": "And of course - cheer the Valkyries at their Championship Parade on Thanksgiving morning along the Embarcadero!"
-    },
-    {
-      "section": "🏆 Golden State Valkyries - Championship Parade",
-      "games": [
-        {
-          "teams": "2026 WNBA Champions Parade",
-          "detail": "Parade from Ferry Building along the Embarcadero toward Oracle Park. Fan line-up begins at 9am.",
-          "when": "Thu Nov 26\n12:00 PM",
-          "price": "Free"
-        }
-      ],
-      "note": "This is the one. Be there."
+      ]
     }
   ],
   "concerts": [
@@ -707,30 +678,6 @@
     ],
     "solo": [
       {
-        "tier": "free",
-        "badge": "The Free One",
-        "est": "$0",
-        "title": "Thanksgiving Morning, Done Right",
-        "tagline": "Start the holiday with something that actually means something",
-        "steps": [
-          {
-            "time": "4:15 AM",
-            "title": "Indigenous Peoples Sunrise Ceremony - Alcatraz",
-            "detail": "Take the early boat ($12) to Alcatraz and join the International Indian Treaty Council's annual gathering as the sun rises over the Bay. Powerful, moving, and unlike anything else in the city."
-          },
-          {
-            "time": "8:00 AM",
-            "title": "SF Turkey Trot - Golden Gate Park",
-            "detail": "Back on the mainland in time for the 24th annual Turkey Trot - 5 miles, 3 miles, or just cheer from the sidelines. The park at Thanksgiving morning is genuinely magical."
-          },
-          {
-            "time": "10:30 AM",
-            "title": "Line up for the Valkyries Parade",
-            "detail": "Head to the Embarcadero early - fans can line up from 9am for the noon parade. Find your spot, get a coffee, and soak in one of the great civic celebrations of the year. Free."
-          }
-        ]
-      },
-      {
         "tier": "$$",
         "badge": "The Sweet Spot",
         "est": "$60-$90",
@@ -864,30 +811,6 @@
       }
     ],
     "friends": [
-      {
-        "tier": "free",
-        "badge": "The Free One",
-        "est": "$0",
-        "title": "Friendsgiving Warm-Up",
-        "tagline": "Turkey Trot, parade, and no money spent",
-        "steps": [
-          {
-            "time": "8:00 AM",
-            "title": "SF Turkey Trot - Golden Gate Park",
-            "detail": "Get the whole crew out for the Turkey Trot on Thanksgiving morning - 5 miles, 3 miles, or kids dash. Communal suffering before communal eating is a time-honored tradition."
-          },
-          {
-            "time": "9:30 AM",
-            "title": "SF SPCA Holiday Windows at Macy's - Walk Over",
-            "detail": "Post-run, grab coffee and walk to Macy's Union Square to see the puppies and kittens. Free, festive, and everyone's heart grows three sizes."
-          },
-          {
-            "time": "11:00 AM",
-            "title": "Line Up for Valkyries Championship Parade",
-            "detail": "Head to the Embarcadero, find the best spot, and cheer your lungs out for the Golden State Valkyries. Free, historic, and the ultimate Thanksgiving morning flex."
-          }
-        ]
-      },
       {
         "tier": "$$",
         "badge": "The Sweet Spot",
