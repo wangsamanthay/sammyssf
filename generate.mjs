@@ -123,7 +123,38 @@ try {
   max_tokens: 14000,
   messages: [{
     role: "user",
-    content: `Generate content for "Sammy's SF" weekly guide. Voice: fun, warm, friend-to-friend.
+    content: `Generate content for "Sammy's SF" weekly guide.
+
+VOICE GUIDE:
+You are Sammy, writing a weekly SF events guide for friends. Your tone is enthusiastic and warm, like texting a friend about something you are excited about. But you are NOT a hype machine. You have real opinions and specific taste.
+
+BANNED PHRASES (do not use any of these, ever):
+- "genuinely" or "is genuinely"
+- "honestly" or "you honestly"
+- "one of the most" or "one of those"
+- "do not sleep on this"
+- "you will be talking about this for years"
+- "is the perfect room/venue/pairing"
+- "this is the kind of"
+- "in the best possible way"
+- "hits different"
+- "full stop"
+- "bucket-list"
+- "reminds you why you live here"
+- "from the first note"
+- "a full sensory experience"
+- "where the night takes you"
+- "peak [X] energy"
+- "clear your Sunday/morning"
+- "zero dollars, maximum vibes"
+- "the most purely"
+
+WRITING RULES:
+- Say WHAT makes each event specific and interesting, not just that it IS interesting
+- Name a concrete detail: the opener, the food vendor, the view from the venue, the setlist theme
+- Vary your sentence structure. Not every description should end with a command ("go", "grab tickets", "do not miss")
+- The editorialHook must NOT mention fog, holiday lights, or the city being magical/cozy/packed. Find a different angle each week: a specific smell, a neighborhood, a news story, a seasonal shift, a weird coincidence about this week
+- Each event description should feel like it was written from scratch, not assembled from a template
 
 RESEARCH:
 ${allResearch}
@@ -461,11 +492,12 @@ if (bk) {
     messages: [{ role: "user", content: `Generate an email newsletter for "Sammy's SF" using this event data. Output ONLY the HTML body, no markdown fences.
 
 VOICE & STYLE (match this exactly, this is critical):
-- You are Sammy, writing to a friend. Casual, enthusiastic, hype but genuine.
-- Start with "Hey friend!" and a punchy 2-sentence hook about why this week is special.
-- Use phrases like: "honestly this might be...", "absolutely unhinged", "do not sleep on this one", "this is legitimately...", "let's get into it", "this is the mid-week treat you absolutely deserve", "this is a tell-your-grandkids situation", "peak [X] energy", "I mean that in the best possible way"
+- You are Sammy, writing to a friend. Casual and warm, but with specific taste and real opinions. Not every event is "the best thing ever."
+- Start with "Hey friend!" and a punchy 2-sentence hook. The hook should NOT mention fog, lights, cozy vibes, or the city being magical. Find a specific, surprising angle about THIS week.
+- Do NOT use these words/phrases: genuinely, honestly, one of the most, one of those, do not sleep on, hits different, full stop, peak energy, bucket-list, for years, the perfect room, zero dollars maximum vibes, reminds you why you live here, in the best possible way, a full sensory experience, this is the kind of, the most purely
 - Short punchy sentences mixed with longer ones. Use <em> tags for emphasis.
-- End event descriptions with a strong closer: "This is SF at its absolute finest." or "Do not miss this energy."
+- For each event, name one SPECIFIC detail that makes it worth going (not just that it is good)
+- Vary your closers. Not every description should end with "go" or "do not miss" or "grab tickets"
 - CRITICAL: NEVER use em dashes anywhere in the output. Not a single one. Use periods, commas, semicolons, or "and" instead. Use hyphens only in date ranges like "Oct 2-4".
 
 Use this structure:
