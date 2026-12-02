@@ -112,6 +112,16 @@ if (featGame) {
   </div>`;
 }
 
+// Events (top pick)
+const featEvent = (data.picks || [])[0];
+if (featEvent) {
+  panelFeatHtml.events = `<div class="panel-featured">
+    <div class="panel-feat-name">${esc(featEvent.t)}</div>
+    <div class="panel-feat-detail">${esc(featEvent.w)}</div>
+    <div class="panel-feat-meta">${(featEvent.tags||[]).slice(0,2).map(t=>esc(t)).join(' · ')}</div>
+  </div>`;
+}
+
 // Singles
 const featSingle = (data.singles || [])[0];
 if (featSingle) {
@@ -170,7 +180,6 @@ html = html.replace("<!--CONCERTS-->", concertsHtml);
 
 let concertsOngHtml = (data.concertsOngoing||[]).map(o=>`<div class="ongoing"><h4>${esc(o.t)}</h4><p>${esc(o.d)}</p></div>`).join("\n  ");
 html = html.replace("<!--CONCERTS_ONGOING-->", concertsOngHtml);
-
 // Singles
 let singlesHtml = (data.singles||[]).map(s=>`<div class="card">
     <div class="card-top"><h3>${esc(s.t)}</h3><div class="card-when">${esc(s.w)}</div></div>
