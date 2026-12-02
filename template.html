@@ -109,6 +109,14 @@
   .panel-deco { display: none; }
   .panel-shapes { display: none; }
 
+  /* Mobile: stack section panels vertically */
+  @media (max-width: 600px) {
+    .landing-panels { flex-direction: column; overflow-x: visible; scroll-snap-type: none; padding: 0 1rem 1rem; }
+    .landing-panel { flex: none; max-width: 100%; min-height: auto; flex-direction: row; align-items: center; gap: 1rem; padding: 0.9rem 1.2rem; }
+    .landing-panel-icon { font-size: 1.4rem; flex-shrink: 0; }
+    .panel-featured { display: none; }
+  }
+
   .main-content { display: none; }
   .main-content.visible { display: block; }
 
