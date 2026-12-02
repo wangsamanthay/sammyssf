@@ -109,12 +109,26 @@
   .panel-deco { display: none; }
   .panel-shapes { display: none; }
 
-  /* Mobile: stack section panels vertically */
+  /* Mobile: stack section panels vertically with tinted cards */
   @media (max-width: 600px) {
-    .landing-panels { flex-direction: column; overflow-x: visible; scroll-snap-type: none; padding: 0 1rem 1rem; }
-    .landing-panel { flex: none; max-width: 100%; min-height: auto; flex-direction: row; align-items: center; gap: 1rem; padding: 0.9rem 1.2rem; }
-    .landing-panel-icon { font-size: 1.4rem; flex-shrink: 0; }
+    .landing-panels { flex-direction: column; overflow-x: visible; scroll-snap-type: none; padding: 0 1rem 1rem; gap: 8px; }
+    .landing-panel { flex: none; max-width: 100%; min-height: auto; flex-direction: row; align-items: center; gap: 14px; padding: 14px 16px; border-top: none; border-left: 4px solid #ccc; border-radius: 14px; }
+    .landing-panel-icon { font-size: 1.3rem; flex-shrink: 0; }
+    .landing-panel-title { margin-bottom: 1px; }
+    .landing-panel-sub { font-size: 0.62rem; }
     .panel-featured { display: none; }
+    .landing-panel[data-section="playbooks"] { background: #FFF3EE; border-left-color: #E8734A; }
+    .landing-panel[data-section="playbooks"] .landing-panel-title { color: #C75A30; }
+    .landing-panel[data-section="events"] { background: #FEF0F3; border-left-color: #D4536B; }
+    .landing-panel[data-section="events"] .landing-panel-title { color: #B83A54; }
+    .landing-panel[data-section="eats"] { background: #FCE4EC; border-left-color: #AD1457; }
+    .landing-panel[data-section="eats"] .landing-panel-title { color: #8E0E42; }
+    .landing-panel[data-section="concerts"] { background: #EEF0F7; border-left-color: #6B7FAA; }
+    .landing-panel[data-section="concerts"] .landing-panel-title { color: #4A5A8A; }
+    .landing-panel[data-section="sports"] { background: #FDF8EE; border-left-color: #D4A843; }
+    .landing-panel[data-section="sports"] .landing-panel-title { color: #A8842E; }
+    .landing-panel[data-section="singles"] { background: #EBF4F8; border-left-color: #2E6B8A; }
+    .landing-panel[data-section="singles"] .landing-panel-title { color: #1F5570; }
   }
 
   .main-content { display: none; }
@@ -319,31 +333,37 @@
     <div class="landing-panels-label">Jump to a section</div>
     <div class="landing-panels-wrap">
     <div class="landing-panels">
-      <a class="landing-panel" style="border-top-color: #E8734A;" onclick="enterSite();showView('plans');">
+      <a class="landing-panel" data-section="playbooks" style="border-top-color: #E8734A;" onclick="enterSite();showView('plans');">
         <div class="landing-panel-icon">📋</div>
         <!--PANEL_FEAT_PLAYBOOKS-->
         <div class="landing-panel-title">Playbooks</div>
         <div class="landing-panel-sub">Curated plans for every occasion</div>
       </a>
-      <a class="landing-panel" style="border-top-color: #D4536B;" onclick="enterSite();showView('eats');">
+      <a class="landing-panel" data-section="events" style="border-top-color: #D4536B;" onclick="enterSite();showView('picks');">
+        <div class="landing-panel-icon">🎉</div>
+        <!--PANEL_FEAT_EVENTS-->
+        <div class="landing-panel-title">Events</div>
+        <div class="landing-panel-sub">This week's top picks</div>
+      </a>
+      <a class="landing-panel" data-section="eats" style="border-top-color: #D4536B;" onclick="enterSite();showView('eats');">
         <div class="landing-panel-icon">🍽</div>
         <!--PANEL_FEAT_EATS-->
         <div class="landing-panel-title">Eats & Bars</div>
         <div class="landing-panel-sub">New spots and classics</div>
       </a>
-      <a class="landing-panel" style="border-top-color: #6B7FAA;" onclick="enterSite();showView('concerts');">
+      <a class="landing-panel" data-section="concerts" style="border-top-color: #6B7FAA;" onclick="enterSite();showView('concerts');">
         <div class="landing-panel-icon">🎵</div>
         <!--PANEL_FEAT_CONCERTS-->
         <div class="landing-panel-title">Concerts</div>
         <div class="landing-panel-sub">Live music this week</div>
       </a>
-      <a class="landing-panel" style="border-top-color: #D4A843;" onclick="enterSite();showView('sports');">
+      <a class="landing-panel" data-section="sports" style="border-top-color: #D4A843;" onclick="enterSite();showView('sports');">
         <div class="landing-panel-icon">⚾</div>
         <!--PANEL_FEAT_SPORTS-->
         <div class="landing-panel-title">Sports</div>
         <div class="landing-panel-sub">Games and watch parties</div>
       </a>
-      <a class="landing-panel" style="border-top-color: #2E6B8A;" onclick="enterSite();showView('singles');">
+      <a class="landing-panel" data-section="singles" style="border-top-color: #2E6B8A;" onclick="enterSite();showView('singles');">
         <div class="landing-panel-icon">💫</div>
         <!--PANEL_FEAT_SINGLES-->
         <div class="landing-panel-title">Singles</div>
