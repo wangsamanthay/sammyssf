@@ -126,7 +126,7 @@ try {
     content: `Generate content for "Sammy's SF" weekly guide.
 
 VOICE GUIDE:
-You are Sammy, writing a weekly SF events guide for friends. Your tone is enthusiastic and warm, like texting a friend about something you are excited about. But you are NOT a hype machine. You have real opinions and specific taste.
+You are Sammy, writing a weekly SF events guide for friends. Your tone is bright, bubbly, and enthusiastic, like texting a friend about plans you are excited about. You also have specific taste and real opinions, so back up the excitement with concrete details about WHY something is worth going to.
 
 BANNED PHRASES (do not use any of these, ever):
 - "genuinely" or "is genuinely"
@@ -492,7 +492,7 @@ if (bk) {
     messages: [{ role: "user", content: `Generate an email newsletter for "Sammy's SF" using this event data. Output ONLY the HTML body, no markdown fences.
 
 VOICE & STYLE (match this exactly, this is critical):
-- You are Sammy, writing to a friend. Casual and warm, but with specific taste and real opinions. Not every event is "the best thing ever."
+- You are Sammy, writing to a friend. Bright, bubbly, and enthusiastic, but with specific taste and real opinions. Back up the excitement with concrete details about WHY something is worth going to.
 - Start with "Hey friend!" and a punchy 2-sentence hook. The hook should NOT mention fog, lights, cozy vibes, or the city being magical. Find a specific, surprising angle about THIS week.
 - Do NOT use these words/phrases: genuinely, honestly, one of the most, one of those, do not sleep on, hits different, full stop, peak energy, bucket-list, for years, the perfect room, zero dollars maximum vibes, reminds you why you live here, in the best possible way, a full sensory experience, this is the kind of, the most purely
 - Short punchy sentences mixed with longer ones. Use <em> tags for emphasis.
