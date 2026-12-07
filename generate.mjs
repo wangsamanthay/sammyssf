@@ -301,8 +301,16 @@ if (heroEventName && picks.length > 0) {
     console.log(`⚠️  Hero "${heroEventName}" not found in picks, defaulting #1: "${picks[0].t}"`);
   }
   data.picks = picks;
+} else if (heroPick > 1 && picks.length >= heroPick) {
+  // No heroEventName but a pick number was specified -- reorder by index
+  picks.forEach(p => { p.hero = false; });
+  const [picked] = picks.splice(heroPick - 1, 1);
+  picked.hero = true;
+  picks.unshift(picked);
+  data.picks = picks;
+  console.log(`Hero pick #${heroPick}: "${picked.t}" moved to #1`);
 } else if (picks.length > 0) {
-  // No hero override — make sure #1 has hero flag
+  // No hero override -- make sure #1 has hero flag
   picks.forEach(p => { p.hero = false; });
   picks[0].hero = true;
 }
