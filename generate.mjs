@@ -105,7 +105,16 @@ if (!useScout) {
     - San Francisco EDM events 19hz.info The Midway Public Works Audio SF 1015 Folsom Halcyon Temple Nightclub
     For each: name, venue, date/time, price, 1-2 sentences.`);
 
-  allResearch = `CONCERTS & MUSIC:\n${r1}\n\nFOOD & EVENTS:\n${r2}\n\nSPORTS & ARTS:\n${r3}\n\nSINGLES & NIGHTLIFE:\n${r4}`;
+  const r5 = await searchBatch("Partiful SF events",
+    `Search for San Francisco events on Partiful for the week of ${dateRange}. Do 2-3 searches:
+    - site:partiful.com san francisco events
+    - site:partiful.com explore sf
+    - partiful SF pop-up market mixer party this week
+    Look for: pop-ups, markets, mixers, parties, art events, community gatherings, holiday events.
+    For each: name, date/time, location, description, price if listed.`);
+
+
+  allResearch = `CONCERTS & MUSIC:\n${r1}\n\nFOOD & EVENTS:\n${r2}\n\nSPORTS & ARTS:\n${r3}\n\nSINGLES & NIGHTLIFE:\n${r4}\n\nPARTIFUL SF EVENTS:\n${r5}`;
 }
 
 console.log(`📝 Total research: ${allResearch.length} chars. Generating JSON...\n`);
