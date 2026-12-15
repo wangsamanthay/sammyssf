@@ -49,7 +49,7 @@ jobs:
           fi
 
           # Get comments on the issue (look for a number 1-5 from the repo owner)
-          PICK=$(gh issue view "$ISSUE_NUM" --json comments -q '.comments[].body' | grep -oE '^[1-5]$' | tail -1 || echo "")
+          PICK=$(gh issue view "$ISSUE_NUM" --json comments -q '.comments[].body' | grep -oP '^\s*[1-5]' | tr -d ' ' | tail -1 || echo "")
 
           if [ -n "$PICK" ]; then
             echo "pick=$PICK" >> $GITHUB_OUTPUT
