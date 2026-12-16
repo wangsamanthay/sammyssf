@@ -1,208 +1,200 @@
 {
-  "dateRange": "December 11 - December 17, 2026",
-  "issue": "21",
-  "editorialHook": "The eucalyptus at Stern Grove is quiet this month, but the rest of the city is absolutely buzzing with the kind of week that makes you cancel your couch plans.",
+  "dateRange": "December 18 - December 24, 2026",
+  "issue": "22",
+  "editorialHook": "The solstice hits on Sunday and the whole city is leaning into it, with longer nights, shorter days, and somehow the most packed event calendar of the year.",
   "picks": [
     {
-      "t": "RENT - SF Playhouse Opening Night",
-      "w": "Fri Dec 11 · 7:30 PM",
-      "d": "Jonathan Larson's rock musical gets its opening night at SF Playhouse's intimate 200-seat space on Post Street, which means you are close enough to feel every beat of 'Seasons of Love.' This is the first night of a full run through February, so opening week energy is real and the cast will be on fire. Worth every penny for a show this emotionally big in a room this small.",
-      "cats": "shows",
-      "price": "$$",
-      "badge": "Opening Night",
+      "t": "Nights of Wonder: Pyramid of Light",
+      "w": "Thu-Sun · 6-9 PM",
+      "d": "A brand-new holiday market at the base of the Transamerica Pyramid, with glowing chalets, warm drinks, and a genuinely wild lineup of nightly programming. Friday brings a Stella Heath x Billie Holiday Christmas jazz set, Saturday is an outdoor Home Alone screening with a Santa meet-and-greet, and Christmas Eve they screen Elf beneath the Pyramid itself. Zero cost to show up, and the redwood park setting makes the whole thing feel like it belongs in a different city entirely.",
+      "cats": "food",
+      "price": "free",
+      "badge": "Free",
       "tags": [
-        "Theater",
-        "Opening Night",
-        "Must-See"
+        "Free",
+        "Outdoors",
+        "Holiday"
       ],
       "hero": true,
       "score": 14
     },
     {
-      "t": "Direct to Earth: Winter Warehouse Gathering",
-      "w": "Sat Dec 12 · Night",
-      "d": "Truncate, Drumcell, and Volvox on the same bill at a new TBA warehouse is the kind of lineup that makes techno heads send frantic texts to their group chats. Drumcell and Volvox rarely share a stage, and Lindsey Herbert and Vorspier round it out into a full night with no weak slots. Check RA for the address drop closer to the date.",
-      "cats": "nightlife",
-      "price": "$$",
-      "badge": "Underground",
-      "tags": [
-        "Techno",
-        "Warehouse",
-        "Electronic"
-      ],
-      "hero": false,
-      "score": 11
-    },
-    {
-      "t": "Let's Glow SF 2026 - Final Weekend",
-      "w": "Thu-Fri Dec 11-13 · 5:30-10 PM",
-      "d": "This is literally the last chance to catch the nation's largest holiday projection arts festival, with 19 international artists painting downtown SF's buildings in animated light. The scale is genuinely impressive, the buildings become unrecognizable in the best way, and it costs nothing. After Sunday it is gone until next year.",
-      "cats": "active",
-      "price": "free",
-      "badge": "Free - Final Weekend",
-      "tags": [
-        "Free",
-        "Art",
-        "Outdoors",
-        "Family"
-      ],
-      "hero": false,
-      "score": 11
-    },
-    {
-      "t": "Metalheadz: Goldie and Photek",
-      "w": "Sat Dec 12 · Night",
-      "d": "Goldie and Photek on the same stage at Public Works is a drum and bass history lesson you can dance to. These two defined the Metalheadz sound in the 90s and they almost never share a lineup, which makes this feel like a genuinely rare opportunity. DRS is also on the bill, which pushes this into a full night of foundational jungle and DnB.",
-      "cats": "nightlife",
-      "price": "$$",
-      "badge": "Rare Lineup",
-      "tags": [
-        "Drum and Bass",
-        "Electronic",
-        "Club"
-      ],
-      "hero": false,
-      "score": 10
-    },
-    {
-      "t": "SF Symphony - Holiday Gaiety with Peaches Christ",
-      "w": "Thu Dec 17 · 7:30 PM",
-      "d": "Peaches Christ co-emceeing a holiday variety show with conductor Edwin Outwater at Davies is exactly as chaotic and wonderful as it sounds. The retro-inspired format means live music, comedy, and spectacle all in one night, with a rotating cast of special guests. Tickets average around $176 so this is a splurge, but it ends the week on the highest possible note.",
-      "cats": "shows",
-      "price": "$$$",
-      "badge": "Only Night",
-      "tags": [
-        "Symphony",
-        "Comedy",
-        "Holiday",
-        "Drag"
-      ],
-      "hero": false,
-      "score": 10
-    },
-    {
-      "t": "HOLY MOLY! Winter Market at the Princess Diaries House",
-      "w": "Sun Dec 13 · 11 AM",
-      "d": "You can shop a holiday market inside the actual firehouse used as Princess Mia's home in 'The Princess Diaries,' which is a sentence I did not expect to ever type. Nearly 8,000 people have already marked themselves as interested on Partiful so arrive early if you want breathing room. The themed photo booth alone is worth the trip.",
-      "cats": "active",
-      "price": "free",
-      "badge": "Only Day",
-      "tags": [
-        "Free",
-        "Pop-Up",
-        "Market",
-        "Only Weekend"
-      ],
-      "hero": false,
-      "score": 10
-    },
-    {
-      "t": "Jorma Kaukonen - Three Night Stand",
-      "w": "Fri-Fri Dec 11-13 · 8 PM",
-      "d": "The Jefferson Airplane co-founder is doing three consecutive nights at the Fillmore, and the extended residency format means each set tends to stretch and evolve in ways a single-night show never does. Jorma's acoustic fingerpicking alone is worth the $64 entry, and Sunday night residency closers tend to get loose and celebratory. Pick whichever night you can get.",
-      "cats": "music",
-      "price": "$$",
-      "badge": "3-Night Run",
-      "tags": [
-        "Folk",
-        "Blues",
-        "Fillmore",
-        "Legend"
-      ],
-      "hero": false,
-      "score": 9
-    },
-    {
-      "t": "SF Winter Vibe Art Fair",
-      "w": "Sat-Sat Dec 12-13 · 11 AM-5 PM",
-      "d": "125 artists and makers at Pier 27 with a full view of the Bay behind them. This is the right scale for a holiday market - big enough to find something unexpected, not so big that you need a map and a strategy. Two days means you can actually take your time.",
-      "cats": "active",
-      "price": "$",
-      "badge": "Weekend",
-      "tags": [
-        "Art",
-        "Market",
-        "Outdoors",
-        "Holiday Shopping"
-      ],
-      "hero": false,
-      "score": 9
-    },
-    {
-      "t": "Swervedriver - Raise at 35",
-      "w": "Sun Dec 13 · 8 PM",
-      "d": "Swervedriver playing their 1990 debut 'Raise' front to back at The Independent is the kind of anniversary show that lands especially hard at a 500-person venue where the walls rattle. The album is wall-of-guitar shoegaze at its most melodic, and The Independent's sound system handles that frequency beautifully. If you have been sleeping on them since the 90s, this is the reentry point.",
-      "cats": "music",
-      "price": "$$",
-      "badge": "Anniversary Show",
-      "tags": [
-        "Shoegaze",
-        "Alt-Rock",
-        "One Night Only"
-      ],
-      "hero": false,
-      "score": 9
-    },
-    {
-      "t": "Japanese Vintage Holiday Pop-Up Market",
-      "w": "Sat Dec 12 · 10 AM-4 PM",
-      "d": "Every item at this Japantown market was donated by the community - vintage ceramics, lacquerware, tea sets, books, and locally made goods at Issei Memorial Hall on Sutter. It is free and donation-based, which means the whole thing runs on goodwill. A slower, more thoughtful alternative to the big weekend crowds downtown.",
-      "cats": "active",
+      "t": "Fort Mason Holiday Night Market",
+      "w": "Fri Dec 18 · 5-10 PM",
+      "d": "The season finale for the Fort Mason Night Market, which means they go all out. DJ HGMNY is back on stage and Mitch Polzak and The Royal Deuces make their debut, while local artisans and Off The Grid food vendors take over the historic waterfront campus. Free admission, and the view of the bay from the piers makes the whole thing worth the trip even if you buy nothing.",
+      "cats": "food",
       "price": "free",
       "badge": "Free",
       "tags": [
         "Free",
-        "Vintage",
-        "Japantown",
+        "Outdoors",
+        "Food"
+      ],
+      "hero": false,
+      "score": 11
+    },
+    {
+      "t": "Death Angel - 11th Annual Xmas Show",
+      "w": "Fri Dec 18 · 8 PM",
+      "d": "Death Angel has been throwing this Christmas metal show at the Fillmore for over a decade, which means the crowd knows every word and brings the energy accordingly. Haunt and The Hunt open, so you get a full night of Bay Area heavy before the headliners even hit. If you have never seen a metal crowd lose their minds on a Friday before Christmas, this is your chance.",
+      "cats": "music",
+      "price": "$$",
+      "badge": "$60+",
+      "tags": [
+        "Music",
+        "Metal",
+        "Fillmore"
+      ],
+      "hero": false,
+      "score": 10
+    },
+    {
+      "t": "45th Annual Encuentro del Canto Popular",
+      "w": "Fri Dec 18 · 7 PM",
+      "d": "Now in its 45th year, this Acción Latina and KALW-presented concert is a cornerstone of Mission cultural life. Latin Grammy winner Mireya Ramos headlines alongside La Misa Negra, Gina Madrid and Audiopharmacy, and DJ La Femme Papi, all inside The Chapel's converted 1914 building with those vaulted ceilings that make everything sound enormous. Day-of tickets are available, so you can decide the day of.",
+      "cats": "music",
+      "price": "$",
+      "badge": "GA",
+      "tags": [
+        "Music",
+        "Latin",
+        "Cultural",
+        "Mission"
+      ],
+      "hero": false,
+      "score": 10
+    },
+    {
+      "t": "Allman Betts Family Revival - A Decade of Revival",
+      "w": "Sat Dec 19 + Sun Dec 20 · 7:30 PM",
+      "d": "Devon Allman and Duane Betts are celebrating 10 years of this touring revival, and the guest list they assembled for the Fillmore run is absurd: Dweezil Zappa, Robert Randolph, Judith Hill, Luther Dickinson, Jimmy Hall, Andy Frasco, and more all share the stage across two nights. Two nights means two different sets, so going both nights is not crazy at all. Doors at 6:30 if you want a good spot.",
+      "cats": "music",
+      "price": "$$",
+      "badge": "Ticketmaster",
+      "tags": [
+        "Music",
+        "Rock",
+        "Fillmore"
+      ],
+      "hero": false,
+      "score": 9
+    },
+    {
+      "t": "MAUM Market - Holiday Edition",
+      "w": "Sun Dec 20 · 11 AM",
+      "d": "MAUM Market takes over the Ferry Building Back Plaza for a holiday edition spotlighting Asian-owned brands, with 100 or so vendors selling ceramics, stationery, jewelry, art, and food. Over 160 people marked interested on Partiful already, which tells you this one draws a crowd. Show up early if you want first crack at the ceramics tables.",
+      "cats": "food",
+      "price": "free",
+      "badge": "Free",
+      "tags": [
+        "Free",
+        "Market",
+        "Cultural"
+      ],
+      "hero": false,
+      "score": 9
+    },
+    {
+      "t": "Cyrus Chestnut Plays A Charlie Brown Christmas",
+      "w": "Fri Dec 18 · 7:30 PM",
+      "d": "Cyrus Chestnut performs Vince Guaraldi's full Peanuts score live at SFJAZZ's Miner Auditorium, which is a small and intimate room that suits this material perfectly. Guaraldi's compositions hold up as serious jazz piano, and hearing them played by a musician of Chestnut's caliber rather than from a streaming playlist is a totally different experience. Worth grabbing tickets before this one fills up.",
+      "cats": "music",
+      "price": "$$",
+      "badge": "Ticketed",
+      "tags": [
+        "Music",
+        "Jazz",
+        "SFJAZZ"
+      ],
+      "hero": false,
+      "score": 9
+    },
+    {
+      "t": "The Mother Hips - Hipsmas Ultimate Setlist Show",
+      "w": "Fri Dec 18 · 8 PM",
+      "d": "Friday night at Great American Music Hall is a fan-voted setlist show, which means the crowd basically programs the night. The Hips have been doing this Hipsmas run for years and the vibe is warm and celebratory, the kind of room where everyone knows the words and nobody is checking their phone. Openers include The New Suburbans and Anna Hillburg, and there is a three-show pass if you want to come back Saturday and Sunday too.",
+      "cats": "music",
+      "price": "$$",
+      "badge": "$34 ADV",
+      "tags": [
+        "Music",
+        "Rock",
+        "GAMH"
+      ],
+      "hero": false,
+      "score": 9
+    },
+    {
+      "t": "Sabo - 20 Years of Sol Selectas at Public Works",
+      "w": "Fri Dec 18 · 9 PM",
+      "d": "Sabo is celebrating 20 years of his Sol Selectas label with an open-to-close set at Public Works, presented by SET and Safra. Sol Selectas sits in that organic house and world-influenced electronic space, so if you like your Friday nights on the warmer, deeper side of the dance floor this is the right call. Tickets run from about $16 to $60 depending on how far in advance you grab them.",
+      "cats": "nightlife",
+      "price": "$$",
+      "badge": "$16-$60",
+      "tags": [
+        "Nightlife",
+        "Electronic",
+        "Mission"
+      ],
+      "hero": false,
+      "score": 8
+    },
+    {
+      "t": "Elf in Concert - San Francisco Symphony",
+      "w": "Fri Dec 18 · 7:30 PM | Sat-Sun · 2 PM",
+      "d": "The San Francisco Symphony performs John Debney's full score live while the movie plays on a big screen overhead at Davies Symphony Hall. It is a genuinely silly movie made genuinely better by hearing a live orchestra land every comedic cue in real time. Kids' tickets are half off, so it also works as a family afternoon on Saturday or Sunday.",
+      "cats": "shows",
+      "price": "$$",
+      "badge": "From $49.50",
+      "tags": [
+        "Shows",
+        "Family",
+        "Symphony"
+      ],
+      "hero": false,
+      "score": 8
+    },
+    {
+      "t": "Jólabókaflóðið - Yule Book Flood",
+      "w": "Fri Dec 18 · 6-9 PM",
+      "d": "The Icelandic tradition of exchanging books on Christmas Eve and spending the night reading gets a San Francisco community version this Friday, and honestly the concept is delightful. Show up, bring a book to swap or just your own reading, and spend the evening in a room full of people who would rather read than scroll. Free and low-key, which makes it a great first stop before anything else you have planned.",
+      "cats": "shows",
+      "price": "free",
+      "badge": "Free",
+      "tags": [
+        "Free",
+        "Cultural",
         "Community"
       ],
       "hero": false,
-      "score": 8
+      "score": 7
     },
     {
-      "t": "Dear San Francisco: Home for the Holidays",
-      "w": "Multiple nights incl Sat Dec 12 and Thu Dec 17 · 7:30 PM",
-      "d": "Club Fugazi's immersive circus show gets its holiday edition through December 30, with aerial acts, acrobatics, and storytelling all crammed into an intimate North Beach theater. It was created by the co-founders of The 7 Fingers, who know how to fill a small space with something that feels enormous. Great date night option if you want something more unusual than dinner.",
-      "cats": "shows",
-      "price": "$$",
-      "badge": "Limited Run",
-      "tags": [
-        "Circus",
-        "Immersive",
-        "North Beach",
-        "Date Night"
-      ],
-      "hero": false,
-      "score": 8
-    },
-    {
-      "t": "Bernadette Peters at Davies Symphony Hall",
-      "w": "Tue Dec 15 · 7:30 PM",
-      "d": "Two Tony Awards and a voice that has not softened with time. Bernadette Peters doing a full evening of show tunes and standards at Davies on a Tuesday night is a rare mid-week treat, and if you have never seen her live, her theatrical timing makes every song feel like a small performance. Dressy but not formal.",
-      "cats": "shows",
-      "price": "$$$",
-      "badge": "One Night Only",
-      "tags": [
-        "Broadway",
-        "Cabaret",
-        "Davies",
-        "Classic"
-      ],
-      "hero": false,
-      "score": 8
-    },
-    {
-      "t": "SFMOMA - 2026 SECA Art Award Opening",
-      "w": "Sat Dec 12 · Opening",
-      "d": "SFMOMA's biannual SECA award celebrates Bay Area artists, and this year's winners - CrossLypka, Em Kettner, and Chanell Stone - each bring very different approaches to the same show. The community opening was Wednesday, so Saturday is your first real chance to see it without the opening-night rush. Free with general admission.",
-      "cats": "active",
+      "t": "Locky at Halcyon",
+      "w": "Fri Dec 18 · 10 PM - 4 AM",
+      "d": "London artist Locky makes his US debut at Halcyon, playing underground house and minimal tech in a brick-and-mortar warehouse with a 24-hour license and cabaret-style layout. Supporting sets from Taking Back Sundance and Midtwn round out the night. Twelve dollars before 11 PM is a genuinely good deal for a room this well-programmed.",
+      "cats": "nightlife",
       "price": "$",
-      "badge": "Opening Week",
+      "badge": "$12 before 11 PM",
       "tags": [
-        "Art",
-        "Museum",
-        "Bay Area Artists",
-        "Opening"
+        "Nightlife",
+        "Electronic",
+        "SoMa"
+      ],
+      "hero": false,
+      "score": 7
+    },
+    {
+      "t": "Vinyl Record Pop-Up at Victory Hall",
+      "w": "Sun Dec 20 · 11:30 AM - 4 PM",
+      "d": "Victory Hall Vinyl Club takes over the Parlor Bar in SoMa for an afternoon of crate digging, with resident DJs spinning soul, funk, jazz, and hip-hop while you browse. It is a Sunday afternoon activity that costs nothing to walk into and usually costs whatever your willpower is worth once you start flipping through the soul section. Good stocking-stuffer hunting if you need a last-minute gift idea.",
+      "cats": "music",
+      "price": "free",
+      "badge": "Free",
+      "tags": [
+        "Free",
+        "Music",
+        "SoMa"
       ],
       "hero": false,
       "score": 7
@@ -210,28 +202,28 @@
   ],
   "ongoing": [
     {
-      "t": "Illuminate SF Festival of Light",
-      "d": "Self-guided outdoor light installations citywide through January 31 - free after dark, no tickets needed."
-    },
-    {
-      "t": "Great Dickens Christmas Fair",
-      "d": "Victorian cosplay and craft vendors at the Cow Palace through December 20 - this week's date is Sunday Dec 13."
+      "t": "SF Ballet - The Nutcracker",
+      "d": "Multiple shows daily at the War Memorial Opera House through December 24, from $126."
     },
     {
       "t": "Winter Walk at Union Square",
-      "d": "Pedestrianized Union Square with pop-up shops and holiday programming through the season."
-    },
-    {
-      "t": "Thrive City Winter Wonderland",
-      "d": "Free holiday activities at Chase Center plaza including a 90-foot Christmas tree."
+      "d": "European-style holiday market on Maiden Lane, daily through December 27, with Santa appearing all week."
     },
     {
       "t": "de Young - Treasures of the Pharaohs",
-      "d": "Running through January 23 - free for Bay Area residents on Saturdays."
+      "d": "130 royal Egyptian antiquities through January 31, free for Bay Area residents on Saturdays."
     },
     {
-      "t": "Asian Art Museum - Vishnu's Cosmic Ocean",
-      "d": "A thousand-year-old Cambodian bronze on view through January 25, open late on Thursdays."
+      "t": "Club Fugazi - Dear San Francisco: Home for the Holidays",
+      "d": "Nightly cabaret variety show in North Beach through December 30, from $86.90."
+    },
+    {
+      "t": "SFMOMA - Feel the Beat: Dance in Photographs",
+      "d": "Photography and movement through February 28, included with $30 admission."
+    },
+    {
+      "t": "David Driskell: Wake Up Everybody at Minnesota Street Project",
+      "d": "Four decades of painting, collage, and prints at Jenkins Johnson Gallery. Closes Saturday December 19, so this is your last shot."
     }
   ],
   "eats": {
@@ -239,345 +231,392 @@
       {
         "type": "Eastern Mediterranean · SoMa",
         "name": "Sutro Hall",
-        "d": "Just opened December 7 in the Art Deco Pacific Telephone Building - Mourad alum Michael Magallanes on the stove, Liz Prueitt on pastry, and a tableside flambeed baked Alaska.",
-        "price": "$$$$ · $90/pp"
+        "d": "Doug Washington and Michelin-pedigreed chef Michael Magallanes opened this in the Art Deco Pacific Telephone Building, with family-style mains and a bar program by Trick Dog co-founder Scott Baird.",
+        "price": "$$$$"
       },
       {
-        "type": "Southern Italian · Embarcadero",
-        "name": "Lucania",
-        "d": "The A16 team took over a Ferry Building space that sat empty since 2020 - all-day format from morning coffee through 10pm cocktails with 100 seats around a central bar.",
-        "price": "$$$ · $55/pp"
+        "type": "Mexican · Mission",
+        "name": "Chicano Nuevo",
+        "d": "A decade-long fish taco pop-up turned permanent tasting menu at 3355 Mission, with six courses of masa-driven cooking Thursday through Sunday.",
+        "price": "$$$$ · ~$95/pp"
       },
       {
-        "type": "Filipino Tasting Menu · Nob Hill",
+        "type": "Filipino · Nob Hill",
         "name": "Restaurant Naides",
-        "d": "The Infatuation called it tasting menu of the year - around $700 for two with drinks and apparently the moment they heard 'final course' they were sad about it.",
-        "price": "$$$$ · $350/pp"
+        "d": "The Infatuation called it the tasting menu of the year. The most acclaimed new restaurant in SF in 2026 by most measures.",
+        "price": "$$$$ · ~$350/pp"
       },
       {
-        "type": "Thin Crust Pizza · Inner Richmond",
-        "name": "Rose Pizzeria",
-        "d": "Berkeley's natural-wine pizza spot brought its sourdough crust and house pizza wine to the Inner Richmond this spring - $13 glass, 10/10 tang.",
-        "price": "$$ · $25/pp"
-      },
-      {
-        "type": "Wine Bar · Bernal Heights",
-        "name": "Fat Cat and The Mantis",
-        "d": "The Infatuation's most fun dinner spot of 2026 merges the Fat Cat wine bar with the Claws of Mantis Vietnamese pop-up - two restaurants sharing one space, which apparently works extremely well.",
-        "price": "$$$$ · $80/pp"
-      },
-      {
-        "type": "Seafood Mexican · Presidio Heights",
+        "type": "Mexican · Presidio Heights",
         "name": "Maria Isabel",
-        "d": "The Dalida team's Mexican spin-off focuses on seasonal seafood and pours sotol, bacanora, and raicilla alongside the usual agave options.",
-        "price": "$$$$ · $75/pp"
+        "d": "From the Dalida team, with a bar focused on sotol, bacanora, and raicilla alongside Mexican wines from underrepresented regions.",
+        "price": "$$$$"
+      },
+      {
+        "type": "Italian Cafe · Jackson Square",
+        "name": "Bar Coto",
+        "d": "The Quince and Cotogna team opened this walk-in-only all-day cafe for espresso and gelato by day, wine and snacks at night.",
+        "price": "$$ · ~$20/pp"
+      },
+      {
+        "type": "Vietnamese + Natural Wine · Bernal Heights",
+        "name": "Fat Cat and The Mantis",
+        "d": "A pink-hued wine bar hosting the Claws of Mantis Vietnamese pop-up, with a $75 nine-course tasting menu on Sundays and Mondays only.",
+        "price": "$$$$"
       }
     ],
     "classic": [
       {
-        "type": "Italian · Jackson Square",
+        "type": "Italian · Russian Hill",
         "name": "Cotogna",
-        "d": "While you wait for a table next door, Bar Coto now does walk-in coffee, sandwiches, and gelato all day - then cocktails and small plates at night.",
-        "price": "$$$ · $60/pp"
+        "d": "Michael Tusk's wood-fired trattoria remains the best casual-ish Italian in the city, with a pasta selection that changes daily.",
+        "price": "$$$ · ~$70/pp"
       },
       {
-        "type": "Italian-American · North Beach",
-        "name": "Zuni Cafe",
-        "d": "The wood-fired chicken for two still takes 45 minutes and is still worth every minute - order it immediately when you sit down.",
-        "price": "$$$ · $65/pp"
+        "type": "Dim Sum · Richmond",
+        "name": "Dragon Beaux",
+        "d": "Cantonese dim sum with beautiful presentation and reliable XLBs, worth the trip to the Outer Richmond on a weekend morning.",
+        "price": "$$ · ~$35/pp"
       },
       {
-        "type": "Dim Sum · Chinatown",
-        "name": "City View Restaurant",
-        "d": "Best weekend dim sum cart service in the city - arrive by 10:30 AM or accept a wait.",
-        "price": "$$ · $25/pp"
+        "type": "Oysters + Seafood · Ferry Building",
+        "name": "Hog Island Oyster Co.",
+        "d": "Still the right call before the MAUM Market or a ferry ride, with half-shells and clam chowder right on the water.",
+        "price": "$$ · ~$40/pp"
+      },
+      {
+        "type": "Burmese · Tenderloin",
+        "name": "Burma Superstar",
+        "d": "The tea leaf salad and rainbow salad remain two of the most distinctive dishes in SF. Worth the wait on a weeknight.",
+        "price": "$$ · ~$30/pp"
+      },
+      {
+        "type": "Pizza · SoMa",
+        "name": "Zero Zero",
+        "d": "Neapolitan-style pizza close to Davies Symphony Hall, solid pre-concert option before the Elf screening or Holly Jolly Pops.",
+        "price": "$$ · ~$35/pp"
       },
       {
         "type": "Tacos · Mission",
         "name": "La Taqueria",
-        "d": "Cash only, no rice in the burrito, and the carnitas are still the benchmark everything else is measured against.",
-        "price": "$ · $15/pp"
-      },
-      {
-        "type": "Ramen · Japantown",
-        "name": "Marufuku Ramen",
-        "d": "Hakata-style tonkotsu with a broth that takes 20 hours - worth the line, especially on a cold December night.",
-        "price": "$$ · $22/pp"
+        "d": "The Mission's most argued-about taqueria, still making the case for a simple, unadorned burrito done exactly right.",
+        "price": "$ · ~$15/pp"
       }
     ]
   },
   "bars": [
     {
-      "type": "Agave Spirits · Marina",
-      "name": "Stir Crazy",
-      "d": "New bar from the Mezcalito bar manager, now in the old Black Magic Voodoo Lounge space - deep and curated spirits program in a neighborhood setting.",
-      "price": "$$ · $16/drink"
+      "type": "Cocktail Bar · Mission",
+      "name": "Dalva",
+      "d": "Low-lit and unhurried, with a back bar called the Hideout that feels like a secret room. Good cocktails and a jukebox that earns its keep.",
+      "price": "$ · ~$14/drink"
+    },
+    {
+      "type": "Natural Wine · Mission",
+      "name": "Bar Part Time",
+      "d": "The Mission natural wine bar known for turning into a late-night dance rave on weekends. Downtime next door is their new food-focused sibling.",
+      "price": "$$ · ~$16/drink"
     },
     {
       "type": "Cocktail Bar · SoMa",
       "name": "Trick Dog",
-      "d": "Scott Baird's rotating themed menu concept has never gotten old - still the most creative cocktail program in the city.",
-      "price": "$$ · $17/drink"
+      "d": "Rotating themed menus and reliably creative cocktails in a large, lively room. The team behind the bar program at new Sutro Hall comes from here.",
+      "price": "$$ · ~$17/drink"
     },
     {
-      "type": "Wine Bar · Mission",
-      "name": "Ungrafted",
-      "d": "Natural wine bar with a food menu serious enough to call it dinner - the cheese plate and a bottle of something orange is the move.",
-      "price": "$$ · $16/drink"
+      "type": "Dive Bar · Divisadero",
+      "name": "Club Waziema",
+      "d": "Ethiopian bar on Divisadero with injera and tej (honey wine) and a back room that hosts WTTD dance nights on weekends.",
+      "price": "$ · ~$10/drink"
     },
     {
-      "type": "Dive Bar · Tenderloin",
-      "name": "Aunt Charlie's Lounge",
-      "d": "The Turk Street institution with Hot Boxxx Girls on weekends - cheap, loud, and genuinely fun in a way that nothing fancy can replicate.",
-      "price": "$ · $8/drink"
+      "type": "Whiskey Bar · North Beach",
+      "name": "Vesuvio Cafe",
+      "d": "The Beat-era landmark next to City Lights, still exactly what it always was. Good for a glass of something before or after Cobb's Comedy Club around the corner.",
+      "price": "$ · ~$10/drink"
     },
     {
-      "type": "Rooftop Bar · Nob Hill",
-      "name": "Top of the Mark",
-      "d": "The 19th-floor view from the InterContinental Mark Hopkins is best in December when the city lights are out and the sky is clear.",
-      "price": "$$$ · $22/drink"
+      "type": "Wine Bar · Hayes Valley",
+      "name": "Riddler",
+      "d": "Champagne-focused wine bar in Hayes Valley, walking distance from Davies Symphony Hall and SFJAZZ Center. Good post-concert stop.",
+      "price": "$$ · ~$18/drink"
     },
     {
-      "type": "Speakeasy · Tenderloin",
-      "name": "Benjamin Cooper",
-      "d": "No sign, buzzer entry, and some of the most technically precise cocktails in the city - reservations strongly recommended on weekends.",
-      "price": "$$$ · $20/drink"
+      "type": "Cocktail Bar · Tenderloin",
+      "name": "Rye",
+      "d": "Classic cocktail bar hosting the SF Wine Lovers Speed Dating event on Wednesday the 23rd, but worth visiting any night for a well-made Manhattan.",
+      "price": "$$ · ~$16/drink"
     },
     {
-      "type": "Craft Beer · SoMa",
-      "name": "Cellarmaker Brewing",
-      "d": "Small-batch IPAs and rotating taps in a no-frills taproom - they sell out of the good stuff fast so go early in the week.",
-      "price": "$ · $9/drink"
+      "type": "Bar + Club · SoMa",
+      "name": "Monarch",
+      "d": "On the edge of SoMa with a lounge downstairs and a club upstairs. Second Skin party on Friday features Milli Meng and Femme Jatale.",
+      "price": "$$ · ~$15/drink"
     }
   ],
   "sports": [
     {
-      "section": "🏀 Golden State Warriors · Away This Week",
+      "section": "Basketball - Chase Center",
       "games": [
         {
-          "teams": "Warriors at Memphis Grizzlies",
-          "detail": "Road game - Warriors are 2-8 away from home this season, so this one will be a fight",
-          "when": "Mon Dec 14\n5:00 PM PT",
-          "price": "Watch on TV"
-        },
-        {
-          "teams": "Warriors at Indiana Pacers",
-          "detail": "Second leg of the road stretch before the team returns home December 22",
-          "when": "Wed Dec 16\n4:00 PM PT",
-          "price": "Watch on TV"
+          "teams": "Golden State Warriors vs Dallas Mavericks",
+          "detail": "Marquee Christmas-week matchup at the Chase Center waterfront arena. The only Warriors home game this week so it will be packed.",
+          "when": "Tue Dec 22\n7:30 PM",
+          "price": "From $84"
         }
       ],
-      "note": "No home games at Chase Center this week. Next home game is December 22."
+      "note": "Giants are in the offseason. Opening Day 2027 is March 25."
+    },
+    {
+      "section": "Boxing - Chase Center",
+      "games": [
+        {
+          "teams": "Devin Haney vs Liam Paro - World Welterweight Unification",
+          "detail": "Top Rank Boxing presents a major title unification bout the same week as the Warriors game. Two big nights at Chase Center back to back.",
+          "when": "Sat Dec 19\n5:00 PM",
+          "price": "From $67"
+        }
+      ],
+      "note": "Doors open early. Good pre-dinner plan if you grab a quick bite after."
+    },
+    {
+      "section": "Wiffle Ball - Raimondi Park, Oakland",
+      "games": [
+        {
+          "teams": "OWL Wiffle Ball World Series + Ballers Exhibition",
+          "detail": "The Oakland Ballers host the Organized Wiffle Ball League championship at Raimondi Park, followed by an exhibition game featuring infielder Esai Santos, who just came back from winning the 2026 KBO League in Korea.",
+          "when": "Wed Dec 23\n6:00 PM",
+          "price": "From $2"
+        }
+      ],
+      "note": "Three bases, batters face the stands. Possibly the best $2 you spend this week."
     }
   ],
   "concerts": [
     {
-      "t": "Jorma Kaukonen",
-      "w": "Fri-Fri Dec 11-13 · 8 PM",
-      "d": "Three nights at the Fillmore from the Jefferson Airplane co-founder and Hot Tuna guitarist. The extended residency format tends to push sets in different directions each night, so going twice is not a crazy idea. Acoustic fingerpicking of this caliber in this room is a genuinely special thing.",
-      "venue": "The Fillmore · From $64",
+      "t": "Death Angel - 11th Annual Xmas Show",
+      "w": "Fri Dec 18 · 8 PM",
+      "d": "Eleven years of this Christmas metal tradition at the Fillmore, which means the crowd has been building their energy for it all year. Haunt and The Hunt open, giving you a full evening of Bay Area heavy before Death Angel closes things out. The Fillmore's production makes heavy music hit at a different scale than smaller rooms.",
+      "venue": "The Fillmore · From $60",
       "tags": [
-        "Folk",
-        "Blues",
+        "Metal",
+        "Rock"
+      ],
+      "hi": true
+    },
+    {
+      "t": "The Mother Hips - Hipsmas Shows",
+      "w": "Fri Dec 18 + Sat Dec 19 · 8 PM",
+      "d": "Friday is the fan-voted Ultimate Setlist Show, Saturday is a more standard set, and Sunday there is an acoustic matinee. The Great American Music Hall is an ornate 1907 room that the Hips fill every December like it was built for them. Anna Hillburg and The New Suburbans open both nights.",
+      "venue": "Great American Music Hall · $34 ADV",
+      "tags": [
+        "Rock",
         "Americana"
       ],
-      "hi": true
-    },
-    {
-      "t": "Trippie Redd",
-      "w": "Fri Dec 11 · 8 PM",
-      "d": "The Warfield is a great room for Trippie's range - the emo-rap moments breathe at 2,350 seats and the high-energy trap sections hit hard with a crowd that knows every word. Friday night opener for the weekend.",
-      "venue": "The Warfield · From $71",
-      "tags": [
-        "Hip-Hop",
-        "Emo Rap"
-      ],
       "hi": false
     },
     {
-      "t": "Swervedriver - Raise at 35",
-      "w": "Sun Dec 13 · 8 PM",
-      "d": "Thirty-five years on and the debut album still sounds like nothing else. The Independent is exactly the right size for 'Raise' - close enough that the guitar wall physically affects you. If you missed them the first time around, this anniversary tour is the correction.",
-      "venue": "The Independent · From $60",
+      "t": "Allman Betts Family Revival - A Decade of Revival",
+      "w": "Sat Dec 19 + Sun Dec 20 · 7:30 PM",
+      "d": "Devon Allman and Duane Betts are celebrating 10 years of this touring show with the most stacked guest lineup they have ever assembled: Dweezil Zappa, Robert Randolph, Judith Hill, Luther Dickinson, Jimmy Hall, and Andy Frasco among them. Two nights at the Fillmore means two distinct experiences. Doors at 6:30, worth arriving early.",
+      "venue": "The Fillmore · Ticketmaster",
       "tags": [
-        "Shoegaze",
-        "Alt-Rock",
-        "90s"
+        "Rock",
+        "Southern Rock",
+        "Jam"
       ],
       "hi": true
     },
     {
-      "t": "Willi Carlisle",
-      "w": "Tue Dec 15 · Night",
-      "d": "The Arkansas folk storyteller who draws comparisons to John Prine and Billy Bragg plays The Independent on a Monday, which means a smaller, more devoted crowd and a room that actually listens. His bawdy, heartfelt Americana rewards that kind of attention.",
-      "venue": "The Independent · TBA",
-      "tags": [
-        "Folk",
-        "Americana",
-        "Country"
-      ],
-      "hi": false
-    },
-    {
-      "t": "Yung Gravy - The Joyrider Tour",
-      "w": "Wed Dec 16 · 8 PM",
-      "d": "Terror Reid is on the bill alongside Gravy, which doubles the comedic energy and the charisma. The Fillmore gives the whole thing a bigger-stage feeling than you might expect from a rap show that is also kind of a comedy show. The crowd will be in a great mood.",
-      "venue": "The Fillmore · From $114",
-      "tags": [
-        "Hip-Hop",
-        "Comedy Rap"
-      ],
-      "hi": false
-    },
-    {
-      "t": "SF Symphony - Holiday Gaiety with Peaches Christ",
-      "w": "Thu Dec 17 · 7:30 PM",
-      "d": "Peaches Christ and conductor Edwin Outwater hosting a retro-inspired holiday variety show at Davies is a combination that should not work as well as it does. Special guests and performers shift each year, so even if you caught it before, the lineup is new. Splurge-tier tickets but a legitimately singular night.",
-      "venue": "Davies Symphony Hall · From $73",
-      "tags": [
-        "Symphony",
-        "Holiday",
-        "Drag",
-        "Comedy"
-      ],
-      "hi": true
-    },
-    {
-      "t": "Christian Sands Trio - Holiday Concert",
-      "w": "Fri Dec 11 and Sat Dec 12",
-      "d": "The SFJAZZ Joe Henderson Lab is one of the most acoustically precise small rooms in the city, which makes it ideal for a piano trio. Sands is in the conversation for best jazz pianist working right now and a holiday set from him will have arrangements worth paying attention to.",
-      "venue": "SFJAZZ Center, Joe Henderson Lab · Check SFJAZZ",
+      "t": "Cyrus Chestnut Plays A Charlie Brown Christmas",
+      "w": "Fri Dec 18 · 7:30 PM",
+      "d": "Vince Guaraldi's Peanuts score gets a full solo piano treatment from Cyrus Chestnut in the Miner Auditorium at SFJAZZ. The room holds a few hundred people at most, so this is as intimate as a holiday jazz concert gets in this city. Chestnut is a serious musician playing serious music, even if the source material makes you feel like you are eight years old again.",
+      "venue": "SFJAZZ Center · Ticketed",
       "tags": [
         "Jazz",
-        "Piano",
         "Holiday"
       ],
-      "hi": false
+      "hi": true
     },
     {
-      "t": "Dusky",
-      "w": "Fri Dec 11 · 9:30 PM",
-      "d": "The London duo play deep and melodic house with enough tension built into their tracks that an Audio SF dance floor makes sense. Good start to the weekend before the heavier techno events Saturday night.",
-      "venue": "Audio SF · Check Tickets",
+      "t": "45th Annual Encuentro del Canto Popular ft. Mireya Ramos",
+      "w": "Fri Dec 18 · 7 PM",
+      "d": "Forty-five years of this Acción Latina-presented concert in the Mission, with Latin Grammy winner Mireya Ramos headlining alongside La Misa Negra and Audiopharmacy. The Chapel's vaulted ceilings in that converted 1914 building do real work for this kind of layered Latin music. Day-of tickets available at the door.",
+      "venue": "The Chapel · GA",
       "tags": [
-        "House",
-        "Electronic",
-        "Deep House"
+        "Latin",
+        "World",
+        "Cultural"
       ],
       "hi": false
     },
     {
-      "t": "As You Like It Unedited: Axel Boman Open to Close",
-      "w": "Fri Dec 11 · 9 PM",
-      "d": "Swedish house DJ Axel Boman's first ever open-to-close set with As You Like It at Monarch. An open-to-close format means he builds an actual arc across the whole night, which is very different from a festival set. Monarch's basement keeps things close and sweaty.",
-      "venue": "Monarch · $15-$30 adv / $35 door",
+      "t": "Milk and Bone",
+      "w": "Fri Dec 18 · 9 PM",
+      "d": "The Montreal electronic pop duo plays Rickshaw Stop late Friday night, which is a small and dimly lit room that suits their layered, harmonic sound well. If you have never seen them, they build dense soundscapes from pretty simple parts and their live harmonies are tighter than the records. Good late-night second stop after something earlier in the evening.",
+      "venue": "Rickshaw Stop · TBD",
       "tags": [
-        "House",
-        "Electronic",
-        "Open to Close"
+        "Electronic Pop",
+        "Indie"
+      ],
+      "hi": false
+    },
+    {
+      "t": "Elf in Concert - San Francisco Symphony",
+      "w": "Fri Dec 18 · 7:30 PM | Sat-Sun · 2 PM",
+      "d": "John Debney conducts his own score live while the film plays on the Davies Symphony Hall screen. The orchestra lands every gag with extra comedic precision, which turns a movie you have probably seen 10 times into something new. Kids' tickets are half off, so the Saturday and Sunday matinees work well as a family afternoon.",
+      "venue": "Davies Symphony Hall · From $49.50",
+      "tags": [
+        "Film",
+        "Symphony",
+        "Family"
+      ],
+      "hi": false
+    },
+    {
+      "t": "Swingin Utters + Western Addiction",
+      "w": "Wed Dec 23 · 8:30 PM",
+      "d": "Both bands are SF punk institutions and this show sold out, so your best bet is the door or a resale ticket. If you can get in, it is a raucous pre-Christmas night with two bands who have been playing this city for decades and know exactly how to close out the year.",
+      "venue": "Bottom of the Hill · SOLD OUT",
+      "tags": [
+        "Punk",
+        "Rock"
+      ],
+      "hi": false
+    },
+    {
+      "t": "Oakland Interfaith Gospel Choir - 37th Annual Christmas Eve Concert",
+      "w": "Thu Dec 24 · 7 PM + 9:30 PM",
+      "d": "The choir has been filling the Great American Music Hall on Christmas Eve for 37 years. The 1907 room is ornate and warm and the acoustics make large vocal ensembles sound tremendous. Two shows means you can plan dinner around whichever set works better for you.",
+      "venue": "Great American Music Hall · TBD",
+      "tags": [
+        "Gospel",
+        "Holiday",
+        "Choral"
+      ],
+      "hi": true
+    },
+    {
+      "t": "SF Gay Men's Chorus Holiday Spectacular",
+      "w": "Thu Dec 24 · TBD",
+      "d": "The SF Gay Men's Chorus brings their annual holiday show to the Castro Theatre, which is a 1922 movie palace with a Wurlitzer organ and ceiling murals and the kind of room that makes big choral performances feel cinematic. A Christmas Eve institution in the neighborhood it calls home.",
+      "venue": "Castro Theatre · TBD",
+      "tags": [
+        "Choral",
+        "Holiday",
+        "LGBTQ+"
       ],
       "hi": false
     }
   ],
   "concertsOngoing": [
     {
-      "t": "Dear San Francisco: Home for the Holidays at Club Fugazi",
-      "d": "Immersive aerial circus with a holiday theme running through December 30 in North Beach."
+      "t": "SF Ballet - The Nutcracker",
+      "d": "Multiple daily performances at the War Memorial Opera House through December 24, from $126."
     },
     {
-      "t": "SF Symphony - Grinch Film with Live Orchestra",
-      "d": "The classic film with the SFS playing the score live at Davies - Friday December 11 at 7:30 PM."
+      "t": "Club Fugazi - Dear San Francisco: Home for the Holidays",
+      "d": "Nightly cabaret variety show in North Beach through December 30, from $86.90."
     },
     {
-      "t": "Bernadette Peters at Davies Symphony Hall",
-      "d": "One night only on Tuesday December 15 - Broadway legend, full evening of show tunes."
+      "t": "Holly Jolly Pops - SF Symphony",
+      "d": "Broadway stars Ashley Brown and Christian Dante White with the full orchestra and chorus, Davies Symphony Hall, December 23 at 7:30 PM, from $75."
     },
     {
-      "t": "Merry-Achi Christmas at Davies",
-      "d": "Mariachi holiday extravaganza on Sunday December 13 at 7:30 PM."
+      "t": "Tommy Dorsey Orchestra with Hayden Grove",
+      "d": "Big-band standards and holiday music at Davies Symphony Hall, December 22 at 7:30 PM."
     }
   ],
   "singles": [
     {
-      "t": "Holiday Cheers Singles Speed Dating and Mixer - Ages 25-45",
-      "w": "Fri Dec 11 · 7 PM",
-      "d": "Bay Area Speed Dating runs tight, organized speed dating events where you actually meet 8 to 12 people in one night instead of swiping for months. The holiday theme gives everyone an easy opener and Friday night means you can keep the evening going after. Good option to kick off the weekend.",
+      "t": "Tantra Speed Date - San Francisco",
+      "w": "Sat Dec 19 · 6-9 PM",
+      "d": "Chemistry games and conversation-based matching at a yoga studio in SF, hosted by The Tantra Institute, which claims a 94% connection rate. It is a bit more intentional and body-aware than a standard bar speed-date format, which makes it either very your thing or very not. Smaller group sizes mean you actually remember who you talked to afterward.",
       "tags": [
         "Speed Dating",
-        "Mixer",
-        "Ages 25-45"
+        "Wellness"
       ],
-      "badge": "$$ · Check Eventbrite",
+      "badge": "Eventbrite",
       "link": "https://www.eventbrite.com",
-      "linkText": "Find on Eventbrite"
+      "linkText": "Tickets on Eventbrite"
     },
     {
-      "t": "San Francisco Speed Dating - Ages 32-46 at The Jay Hotel",
-      "w": "Sun Dec 13 · 6-8 PM",
-      "d": "MyCheekyDate runs these at The Jay Hotel on Clay Street, which is a nicer venue than your average speed dating night. Eight to twelve mini-dates in two hours, then you submit your matches afterward. Wraps up by 8 PM so you still have the rest of Sunday.",
+      "t": "SF Wine Lovers Speed Date - Millennials and Gen Z",
+      "w": "Wed Dec 23 · 7-10 PM",
+      "d": "Hosted at Rye Cocktail Bar in the Tenderloin, which is already a great bar to spend a Wednesday evening at. The format is relaxed and low-key, organized by SF Speed Dating which has run over a thousand of these events, so the logistics are smooth. Nice option if you want something social on Christmas Eve Eve without committing to a full night out.",
       "tags": [
         "Speed Dating",
-        "Ages 32-46",
-        "Hotel Venue"
+        "Wine",
+        "Millennial"
       ],
-      "badge": "$$ · Check Eventbrite",
+      "badge": "Eventbrite",
       "link": "https://www.eventbrite.com",
-      "linkText": "Find on Eventbrite"
+      "linkText": "Tickets on Eventbrite"
     },
     {
-      "t": "Gay Men Speed Dating - MyCheekyGayDate at The Jay Hotel",
-      "w": "Tue Dec 15 · 7-9 PM",
-      "d": "Same organizer, same venue, different night - MyCheekyGayDate describes it as 'inclusive speed dating with British charm,' which tracks with their format of structured mini-dates in a relaxed bar setting. They operate in 50 cities and the SF nights consistently fill up.",
+      "t": "SF Lesbian, Bi, Trans and Queer+ Speed Dating",
+      "w": "Sat Dec 19 · TBD",
+      "d": "LGBTQ+ speed dating focused on authentic conversation rather than gimmicks, with a format designed for real connection. Friday evening in SF with a room full of queer singles looking to actually meet people rather than swipe is a pretty good way to start the weekend.",
       "tags": [
-        "LGBTQ+",
         "Speed Dating",
-        "Gay Men"
+        "LGBTQ+"
       ],
-      "badge": "$$ · Check Eventbrite",
+      "badge": "Eventbrite",
       "link": "https://www.eventbrite.com",
-      "linkText": "Find on Eventbrite"
+      "linkText": "Tickets on Eventbrite"
     },
     {
-      "t": "SF Clothing Swap at Humanmade SoMa",
-      "w": "Sun Dec 13 · 11 AM",
-      "d": "Five thousand people marked interested, which tells you something. The event brings in Goodwill SF Bay, Rareform (bags made from retired billboards), and Herderin alongside clothing repair workshops - so it is actually about sustainable fashion, not just a swap. Free and the kind of place where you end up talking to strangers for an hour.",
+      "t": "WTTD.001 at Club Waziema",
+      "w": "Sat Dec 19 · 9 PM - 2 AM",
+      "d": "WTTD Radio launches its first proper event at Club Waziema on Divisadero, spinning house, Miami bass, jungle, and UKG in a small Ethiopian bar that is way more fun than it has any right to be. Sixty-four people marked interested on Partiful already. Good Saturday option if you want to meet people through shared taste in music rather than structured dating formats.",
       "tags": [
-        "Free",
-        "Community",
-        "Sustainable Fashion",
-        "Social"
+        "Nightlife",
+        "Dance",
+        "Community"
       ],
-      "badge": "Free",
+      "badge": "Partiful",
       "link": "https://partiful.com/explore/sf",
-      "linkText": "Find on Partiful"
+      "linkText": "RSVP on Partiful"
     },
     {
-      "t": "Run Club SF - Thursday Speed Work at Kezar Stadium",
-      "w": "Fri Dec 11 · Evening",
-      "d": "Kezar Stadium on a December night with a group of people who showed up anyway is a very specific vibe, and it draws a consistently friendly crowd. Run Club SF bills itself as a social club with a running problem - 12-minute miles welcome and there are usually drinks after.",
+      "t": "Jólabókaflóðið - Yule Book Flood",
+      "w": "Fri Dec 18 · 6-9 PM",
+      "d": "The Icelandic book-gifting tradition turned SF community event. You bring a book, you swap, you spend the evening reading in a room full of people who actually like books. Very low pressure and very free, which makes it a solid first stop on a Friday before anything louder later in the evening.",
       "tags": [
-        "Active",
-        "Run Club",
-        "Social",
-        "Recurring"
+        "Community",
+        "Free",
+        "Cozy"
       ],
-      "badge": "Paid Membership",
-      "link": "https://www.runclubsf.com",
-      "linkText": "Check Run Club SF"
+      "badge": "Free · Partiful",
+      "link": "https://partiful.com/explore/sf",
+      "linkText": "RSVP on Partiful"
+    },
+    {
+      "t": "Roast Battle Bay Area at Cobbs Comedy Club",
+      "w": "Fri Dec 18 · 9:30 PM",
+      "d": "Free comedy show at Cobbs featuring comics you would normally pay to see at Punch Line and SF Sketchfest, all in a roast-battle format that gets loud and silly fast. Two-drink minimum, 18 and up. It is the kind of room where strangers bond over watching comedians eviscerate each other, which is a surprisingly good way to meet people.",
+      "tags": [
+        "Comedy",
+        "Free",
+        "Nightlife"
+      ],
+      "badge": "Free · RSVP Required",
+      "link": "https://www.cobbscomedyclub.com",
+      "linkText": "RSVP at Cobbs"
     }
   ],
   "singlesOngoing": [
     {
-      "t": "SF FrontRunners - LGBTQ+ Run/Walk Club",
-      "d": "Three weekly meetups on Tuesday, Thursday, and Saturday - all paces welcome, founded in 1974, the original chapter."
+      "t": "Run Club SF - Winter Season",
+      "d": "Tuesday evenings in Golden Gate Park, Thursday speed work at Kezar Stadium, Saturday adventure runs. Paid membership, all paces welcome."
     },
     {
-      "t": "Volo Sports SF",
-      "d": "Ongoing adult recreational leagues in basketball, bocce, kickball, and bowling throughout December."
+      "t": "SF FrontRunners Weekly Meetups",
+      "d": "LGBTQ+ run and walk club meeting Tuesdays at the Ferry Building, Thursdays at Market and Noe, Saturdays at Blue Heron Lake. Free and all abilities welcome."
     },
     {
-      "t": "SF Mission Fun Runs",
-      "d": "Monday evenings at 6:30 PM, 5K beginner-friendly run starting at a rotating Mission bar or restaurant."
+      "t": "Volo Sports SF Social Leagues",
+      "d": "Basketball, bocce, bowling, and kickball leagues running through the holiday week. Good for meeting people through team activity rather than bar settings."
     }
   ],
   "playbooks": {
@@ -585,72 +624,72 @@
       {
         "tier": "free",
         "badge": "The Free One",
-        "est": "$0",
-        "title": "Light Art and a Night Market",
-        "tagline": "Walk through the projection festival, then browse the Fillmore Night Market.",
+        "est": "$0 (drinks optional)",
+        "title": "Pyramid Night",
+        "tagline": "Glowing chalets, outdoor jazz, and a Billie Holiday Christmas set under the Transamerica Pyramid",
         "steps": [
           {
-            "time": "5:30 PM",
-            "title": "Let's Glow SF",
-            "detail": "Start downtown for the final weekend of the national's largest holiday projection arts festival. The buildings look completely transformed and you can wander at your own pace."
-          },
-          {
-            "time": "7 PM",
-            "title": "Fillmore After Dark Night Market",
-            "detail": "Head to 1300 Fillmore for the free night market running 5 to 9 PM with live blues, food, and boutique bingo. Easy conversation starter and no pressure."
+            "time": "6:00 PM",
+            "title": "Nights of Wonder: Pyramid of Light",
+            "detail": "Head to the Transamerica Redwood Park for glowing chalets and warm drinks. Friday night features a Stella Heath x Billie Holiday Christmas jazz set from 6-9 PM. Free to enter, buy a warm drink from one of the vendors and find a spot near the stage."
           },
           {
             "time": "8:30 PM",
-            "title": "Wrap Up in the Fillmore",
-            "detail": "The neighborhood has good bar options if the night is going well - walk and decide together where you land."
+            "title": "Walk to North Beach",
+            "detail": "It is a short walk up Columbus from the Pyramid to North Beach. Grab a table at Vesuvio, order something warm, and decompress from the outdoor portion of the evening."
+          },
+          {
+            "time": "9:30 PM",
+            "title": "Roast Battle Bay Area at Cobbs",
+            "detail": "Cobbs is right there in North Beach and the Roast Battle is free with RSVP. Two-drink minimum but no cover, and the room gets electric. A solid way to end a Friday without spending much at all."
           }
         ]
       },
       {
         "tier": "$$",
-        "badge": "The Good One",
+        "badge": "The Date Night",
         "est": "$120-$160 for two",
-        "title": "Circus Show and Japanese Vintage",
-        "tagline": "Afternoon vintage shopping in Japantown, then Club Fugazi's aerial circus.",
+        "title": "Jazz and Japanese Whisky",
+        "tagline": "Intimate piano, Vince Guaraldi, and a neighborhood walk through Hayes Valley",
         "steps": [
           {
-            "time": "10 AM",
-            "title": "Japanese Vintage Holiday Pop-Up",
-            "detail": "Start at Issei Memorial Hall on Sutter for the community vintage market - ceramics, lacquerware, clothing, and local goods. Free and donation-based, low-stakes Saturday morning energy."
-          },
-          {
-            "time": "1 PM",
-            "title": "Lunch in Japantown",
-            "detail": "Walk to Marufuku Ramen for tonkotsu - the 20-hour broth is exactly what a cold December day calls for. Expect a short wait."
+            "time": "6:30 PM",
+            "title": "Dinner at Zero Zero",
+            "detail": "Pre-concert Neapolitan pizza a short walk from SFJAZZ and Davies. Order the burrata and one of the wood-fired pies, keep it simple so you have room to breathe before the show."
           },
           {
             "time": "7:30 PM",
-            "title": "Dear San Francisco at Club Fugazi",
-            "detail": "The holiday edition of the immersive aerial circus at Club Fugazi in North Beach - tickets from $55. The 7 Fingers co-founders created it and the acrobatics in an intimate room are genuinely surprising."
+            "title": "Cyrus Chestnut at SFJAZZ",
+            "detail": "Chestnut plays Vince Guaraldi's full Charlie Brown Christmas score solo piano in the Miner Auditorium. Intimate room, serious musicianship, and deeply familiar music played at a level most people have never heard it performed. About 90 minutes total."
+          },
+          {
+            "time": "9:30 PM",
+            "title": "Nightcap at Riddler",
+            "detail": "The champagne-focused wine bar in Hayes Valley is a short walk from SFJAZZ. Order a glass of something sparkling, recap the show. The room is pretty and calm, which makes it good for actual conversation at the end of a night."
           }
         ]
       },
       {
         "tier": "$$$",
         "badge": "The Splurge",
-        "est": "$250-$350 for two",
-        "title": "Opening Night and Dinner",
-        "tagline": "RENT opening night at SF Playhouse, dinner at Sutro Hall beforehand.",
+        "est": "$350+ for two",
+        "title": "Metal and Mediterranean",
+        "tagline": "Art Deco cocktails at the new Sutro Hall, then Death Angel closes the Fillmore for Christmas",
         "steps": [
           {
             "time": "5:30 PM",
-            "title": "Sutro Hall for Dinner",
-            "detail": "Sutro Hall just opened December 7 in SoMa - Eastern Mediterranean cooking from the Mourad alum, Liz Prueitt pastry, and a tableside flambeed baked Alaska. Reserve ahead on OpenTable."
+            "title": "Drinks at Sutro Hall",
+            "detail": "The new Eastern Mediterranean restaurant in the Art Deco Pacific Telephone Building opened December 7. The bar program is by Trick Dog co-founder Scott Baird, so the cocktails are genuinely considered. Arrive early enough to get a seat and try whatever the bar is highlighting this week."
           },
           {
-            "time": "7:30 PM",
-            "title": "RENT Opening Night at SF Playhouse",
-            "detail": "Opening night of Jonathan Larson's rock musical at SF Playhouse's intimate Post Street space. First night of the run means the cast is at peak energy and the room will feel electric."
+            "time": "7:00 PM",
+            "title": "Dinner at Sutro Hall",
+            "detail": "Chef Michael Magallanes cooks family-style mains with a California-meets-coastal-Mediterranean approach. Order two or three things to share, including whatever vegetable dish is on the menu. The space inside the Pacific Telephone Building is stunning."
           },
           {
-            "time": "10 PM",
-            "title": "Nightcap in the Tenderloin",
-            "detail": "Benjamin Cooper is a few blocks away - buzzer entry speakeasy with technically precise cocktails. Text ahead for a reservation if you can."
+            "time": "8:00 PM",
+            "title": "Death Angel at the Fillmore",
+            "detail": "Walk or ride to the Fillmore for the 11th Annual Xmas Show. Haunt and The Hunt open before Death Angel closes it out. The contrast with dinner is part of the fun. Tickets from $60."
           }
         ]
       }
@@ -660,71 +699,71 @@
         "tier": "free",
         "badge": "The Free One",
         "est": "$0",
-        "title": "Museum Saturday",
-        "tagline": "SFMOMA opening, then the de Young for free.",
+        "title": "Vinyl Sunday",
+        "tagline": "Crate digging in SoMa with resident DJs and no particular agenda",
         "steps": [
           {
-            "time": "11 AM",
-            "title": "SFMOMA - SECA Art Award Opening",
-            "detail": "The 2026 SECA winners CrossLypka, Em Kettner, and Chanell Stone open this weekend. Bay Area residents get in for free with general admission, and Jacob Hashimoto's 75,000-element cloud installation is viewable from outside."
+            "time": "11:00 AM",
+            "title": "MAUM Market at the Ferry Building",
+            "detail": "Browse 100 or so Asian-owned vendors selling ceramics, stationery, and food on the Back Plaza. Free to walk through, good for window shopping or last-minute gift hunting. The food pop-ups are worth checking out before you move on."
           },
           {
-            "time": "1 PM",
-            "title": "Walk Through Golden Gate Park",
-            "detail": "Twenty minutes of walking between SOMA and the park clears your head between museums."
+            "time": "1:00 PM",
+            "title": "Walk the Embarcadero",
+            "detail": "Head south along the waterfront from the Ferry Building down toward SoMa. Good stretch of legs after the market crowd and a nice way to transition between the two stops."
           },
           {
-            "time": "2 PM",
-            "title": "de Young - Treasures of the Pharaohs",
-            "detail": "Bay Area residents get in free on Saturdays. 'Treasures of the Pharaohs' runs through January 23 and 'Nengi Omuku: The Gathering' is also worth the time."
+            "time": "11:30 AM",
+            "title": "Vinyl Pop-Up at Victory Hall",
+            "detail": "The Victory Hall Vinyl Club pop-up runs 11:30 AM to 4 PM at 360 Ritch Street in SoMa. Resident DJs spin soul, funk, and jazz while you flip through crates. Free to enter. Buy something if you find it, leave if you do not. Perfect low-commitment Sunday activity."
           }
         ]
       },
       {
         "tier": "$$",
-        "badge": "The Good One",
-        "est": "$70-$90",
-        "title": "Sunday Shoegaze",
-        "tagline": "Afternoon at the art fair, then Swervedriver at The Independent.",
+        "badge": "The Solo Treat",
+        "est": "$60-$80",
+        "title": "Museum and Metal",
+        "tagline": "David Driskell closes Saturday at Minnesota Street Project, then Death Angel at the Fillmore",
         "steps": [
           {
-            "time": "11 AM",
-            "title": "SF Winter Vibe Art Fair at Pier 27",
-            "detail": "125 artists and makers with a Bay view. Take your time, buy something for yourself, eat whatever the food vendors have going."
+            "time": "12:00 PM",
+            "title": "David Driskell: Wake Up Everybody - Last Day",
+            "detail": "The Jenkins Johnson Gallery show at Minnesota Street Project closes Saturday December 19. Four decades of Driskell's painting, collage, and prints in the Dogpatch gallery space. Free to attend. This is genuinely the last day so do not put it off."
           },
           {
-            "time": "2 PM",
-            "title": "Late Lunch in SoMa",
-            "detail": "Walk from Pier 27 south and find something good - the neighborhoods between the Embarcadero and Divisadero have enough options to make something work."
+            "time": "2:00 PM",
+            "title": "Lunch in Dogpatch",
+            "detail": "Grab food in the neighborhood before heading back toward the Fillmore. The walk or ride gives you time to sit with what you just saw."
           },
           {
-            "time": "8 PM",
-            "title": "Swervedriver at The Independent",
-            "detail": "Raise at 35 played front to back at The Independent from $60. The guitar wall at 500 people is exactly loud enough to feel immersive without destroying your ears."
+            "time": "8:00 PM",
+            "title": "Death Angel at the Fillmore",
+            "detail": "Haunt and The Hunt open the 11th Annual Xmas Show, Death Angel headlines. Going to a metal show solo is actually great. You plant yourself somewhere with a good view and just listen. Tickets from $60, the Fillmore hands out free posters at the end of the night."
           }
         ]
       },
       {
         "tier": "$$$",
-        "badge": "The Splurge",
-        "est": "$200+",
-        "title": "Full Symphony Night",
-        "tagline": "Exploratorium After Dark, then Bernadette Peters at Davies.",
+        "badge": "The Solo Splurge",
+        "est": "$150-$200",
+        "title": "Culture Day",
+        "tagline": "Egyptian antiquities at the de Young, Allman Betts at the Fillmore, and a proper dinner in between",
         "steps": [
           {
-            "time": "6 PM",
-            "title": "Exploratorium After Dark - Solstice",
-            "detail": "The December 17 Afterglow Solstice edition at Pier 15 runs 6 to 10 PM and features Akiko Nakayama's live painting and bioluminescent art. Adults-only, ticketed, and genuinely different from the daytime experience."
+            "time": "11:00 AM",
+            "title": "Treasures of the Pharaohs at the de Young",
+            "detail": "130 pieces lent by the Egyptian Museum in Cairo and the Luxor Museum, including the US debut of finds from the Golden City. Saturday admission is free for Bay Area residents, so bring your ID. Spend two hours here minimum."
           },
           {
-            "time": "7:30 PM",
-            "title": "Bernadette Peters at Davies",
-            "detail": "If you are going Tuesday instead, skip the Exploratorium and come to Davies for 7:30 PM. Two Tony Awards and a full evening of show tunes at one of the best acoustic rooms in the city."
+            "time": "1:30 PM",
+            "title": "Walk Golden Gate Park",
+            "detail": "The de Young is in the middle of the park and a December afternoon walk through it, especially after spending the morning with 3,000-year-old objects, is a good way to reset before an evening show."
           },
           {
-            "time": "10 PM",
-            "title": "Top of the Mark for a Nightcap",
-            "detail": "The 19th-floor bar at the InterContinental Mark Hopkins has the best December view in the city when the sky is clear. Splurge-tier drinks but the view earns it."
+            "time": "6:30 PM",
+            "title": "Dinner then Allman Betts at the Fillmore",
+            "detail": "Doors for the Allman Betts Family Revival are at 6:30. Get dinner in the Fillmore neighborhood first, then settle in for a night with Dweezil Zappa, Robert Randolph, Judith Hill, and a dozen other guests sharing one stage."
           }
         ]
       }
@@ -733,72 +772,72 @@
       {
         "tier": "free",
         "badge": "The Free One",
-        "est": "$0",
-        "title": "Princess Diaries Birthday Market",
-        "tagline": "Shop the Princess Diaries house market and walk the light festival.",
+        "est": "$0 (drinks on friends)",
+        "title": "Night Market Birthday",
+        "tagline": "Fort Mason finale on a Friday, with a waterfront party atmosphere and no cover",
         "steps": [
           {
-            "time": "11 AM",
-            "title": "HOLY MOLY! Winter Market at the Princess Diaries House",
-            "detail": "Start the birthday at the actual firehouse filming location from The Princess Diaries. Nearly 8,000 people want to go, so arrive early. Photo booth, holiday vendors, and an inherently fun premise."
+            "time": "5:00 PM",
+            "title": "Fort Mason Holiday Night Market",
+            "detail": "The season finale is free and runs 5-10 PM on Friday the 18th. DJ HGMNY plays the stage, food vendors are out in force, and the historic campus right on the bay makes for a very good birthday backdrop. Gather your group at the Gateway Pavilion entrance."
           },
           {
-            "time": "1 PM",
-            "title": "Lunch in the Neighborhood",
-            "detail": "Pick something nearby based on the birthday person's taste - North Beach pizza, Mission tacos, or Embarcadero waterfront."
+            "time": "7:30 PM",
+            "title": "Food and drinks from the vendors",
+            "detail": "Off The Grid and local artisan food vendors are set up throughout. Treat the birthday person to whatever they want to eat here. The whole point is wandering around and trying things."
           },
           {
-            "time": "5:30 PM",
-            "title": "Let's Glow SF - Final Weekend",
-            "detail": "Last chance for the projection arts festival downtown. Walk around and let the birthday person pick which buildings to stop at."
+            "time": "9:00 PM",
+            "title": "Transition to Halcyon or Monarch",
+            "detail": "After the market wraps, take the group to Halcyon in SoMa for Locky's US debut at $12 before 11 PM, or to Monarch for the Second Skin party. Both are good options for a birthday group that wants to keep dancing."
           }
         ]
       },
       {
         "tier": "$$",
-        "badge": "The Good One",
-        "est": "$150-$200 for the group",
-        "title": "Art and Acrobatics",
-        "tagline": "Winter Vibe Art Fair, dinner in North Beach, then Club Fugazi.",
+        "badge": "The Birthday Night",
+        "est": "$80-$120/person",
+        "title": "Allman Betts Revival Birthday",
+        "tagline": "An absurd all-star guest list at the Fillmore plus a proper dinner before",
         "steps": [
           {
-            "time": "11 AM",
-            "title": "SF Winter Vibe Art Fair at Pier 27",
-            "detail": "125 artists at Pier 27 makes for good birthday browsing - let everyone buy the birthday person something from a local maker. Bay view included."
-          },
-          {
-            "time": "2 PM",
-            "title": "Late Lunch or Early Dinner",
-            "detail": "Head to North Beach for Cotogna or Bar Coto next door for walk-in coffee and small plates while you wait."
+            "time": "6:00 PM",
+            "title": "Dinner near the Fillmore",
+            "detail": "The Fillmore neighborhood has solid dinner options within walking distance. Book somewhere with good group seating so the whole crew can be together before the show."
           },
           {
             "time": "7:30 PM",
-            "title": "Dear San Francisco: Home for the Holidays at Club Fugazi",
-            "detail": "Book a row of seats for the group at Club Fugazi's holiday circus - aerial acts, acrobatics, and surprises in an intimate North Beach room. From $55 per ticket."
+            "title": "Allman Betts Family Revival at the Fillmore",
+            "detail": "Doors at 6:30, show at 7:30. The guest lineup is enormous, which means surprises all night. Devon Allman, Duane Betts, Dweezil Zappa, Robert Randolph, and Judith Hill are all on the bill across two nights. Pick Saturday or Sunday based on what works for your group."
+          },
+          {
+            "time": "10:30 PM",
+            "title": "Late drinks in the Fillmore neighborhood",
+            "detail": "The Fillmore always feels good after a show there. Find a bar nearby while everyone is still buzzing from the music. The birthday person gets to pick."
           }
         ]
       },
       {
         "tier": "$$$",
         "badge": "The Splurge",
-        "est": "$400+ for a small group",
-        "title": "Opening Night Birthday",
-        "tagline": "RENT opening night with dinner at Sutro Hall - make it a whole event.",
+        "est": "$200-$350/person",
+        "title": "Sutro Hall + Boxing",
+        "tagline": "A new restaurant in a gorgeous Art Deco building, then a world welterweight title fight at Chase Center",
         "steps": [
           {
-            "time": "5 PM",
-            "title": "Pre-Show Drinks at Benjamin Cooper",
-            "detail": "Start the birthday at the Tenderloin speakeasy - book ahead and let the bartenders do their thing. Technically precise cocktails in a room with no sign above the door."
+            "time": "5:00 PM",
+            "title": "Devin Haney vs Liam Paro at Chase Center",
+            "detail": "Top Rank Boxing at Chase Center on Saturday the 19th starting at 5 PM. Undercard fights go first, so arriving early means you catch everything. Tickets from $67, and the Chase Center production for boxing is excellent. Good group energy for a birthday crowd."
           },
           {
-            "time": "6:30 PM",
+            "time": "8:00 PM",
             "title": "Dinner at Sutro Hall",
-            "detail": "Eastern Mediterranean in the Art Deco Pacific Telephone Building - the tableside baked Alaska is birthday-appropriate. Reserve on OpenTable well ahead."
+            "detail": "The Art Deco Pacific Telephone Building in SoMa is a 15-minute ride from Chase Center. Sutro Hall is sharing dishes family-style, which makes it ideal for a birthday group. Pastry by Tartine co-founder Liz Prueitt means you do not need to find a separate birthday dessert spot."
           },
           {
-            "time": "7:30 PM",
-            "title": "RENT Opening Night at SF Playhouse",
-            "detail": "Opening night of the run, intimate 200-seat venue, cast at peak energy. Book the whole group and get there right on time for the best seats."
+            "time": "10:30 PM",
+            "title": "Late night at 1015 Folsom",
+            "detail": "GENESI runs until 2 AM at 1015 Folsom. The multi-room venue is around the corner from SoMa dinner spots and the dance floor is massive. A proper end to a birthday that covered sports, food, and nightlife."
           }
         ]
       }
@@ -808,71 +847,71 @@
         "tier": "free",
         "badge": "The Free One",
         "est": "$0",
-        "title": "SantaCon Saturday",
-        "tagline": "Join the Santa pub crawl starting at Union Square - bring a toy.",
+        "title": "Pyramid Crawl",
+        "tagline": "Free holiday market under the Transamerica Pyramid, then walk to North Beach",
         "steps": [
           {
-            "time": "12 PM",
-            "title": "SantaCon at Union Square Park",
-            "detail": "The annual Santa pub crawl kicks off at noon and runs through 8 PM. Bring a new unwrapped toy for the SF Fire Department Toy Program. Thousands of Santas, fully chaotic, completely free."
+            "time": "6:00 PM",
+            "title": "Nights of Wonder at Transamerica Redwood Park",
+            "detail": "Friday night is Stella Heath x Billie Holiday Christmas jazz from 6-9 PM at the base of the Pyramid. Free entry, glowing chalets, mulled wine available to buy. Good spot for a group to meet up at the start of the evening."
           },
           {
-            "time": "2 PM",
-            "title": "Winter Wonderland Festival at Bayview Opera House",
-            "detail": "If Union Square gets too crowded, the 14th Annual Winter Wonderland at Bayview Opera House is a free community alternative with local performers and vendors."
+            "time": "8:00 PM",
+            "title": "Walk up Columbus to North Beach",
+            "detail": "It is a few blocks north through the Financial District to North Beach. Grab a table somewhere and decompress. City Lights bookstore is open if anyone wants to duck in."
           },
           {
-            "time": "5 PM",
-            "title": "Let's Glow SF Final Weekend",
-            "detail": "End the day walking through the projection festival downtown. The light art hits differently after a full afternoon out."
+            "time": "9:30 PM",
+            "title": "Roast Battle Bay Area at Cobbs",
+            "detail": "Free comedy show at Cobbs with two-drink minimum. For a group of friends who like comedy this is a very good call. The roast battle format gets competitive and funny fast, and everyone leaves with something to quote at each other."
           }
         ]
       },
       {
         "tier": "$$",
-        "badge": "The Good One",
-        "est": "$80-$120 per person",
-        "title": "Warehouse Techno Night",
-        "tagline": "Dinner in SoMa, then Direct to Earth warehouse for Truncate and Drumcell.",
+        "badge": "The Group Night",
+        "est": "$60-$90/person",
+        "title": "Hipsmas Friday",
+        "tagline": "The fan-voted Mother Hips Ultimate Setlist Show at the Great American Music Hall",
         "steps": [
           {
-            "time": "7 PM",
-            "title": "Dinner at Trick Dog",
-            "detail": "Rotating themed cocktail menu and solid food - good pre-show energy. Easy to get a group seated with a reservation."
+            "time": "6:30 PM",
+            "title": "Pre-show drinks in the Tenderloin",
+            "detail": "Great American Music Hall is on O'Farrell. Find a bar in the neighborhood for the pre-show hour. Good time to decide as a group whether you want to do the full weekend run with the three-show pass."
           },
           {
-            "time": "9 PM",
-            "title": "Direct to Earth: Winter Warehouse Gathering",
-            "detail": "Watch RA for the address drop close to the date. Truncate, Drumcell, Volvox, and Lindsey Herbert across a full night at a new warehouse space. This is the underground techno event of the week."
+            "time": "7:00 PM",
+            "title": "Doors at GAMH",
+            "detail": "Get in early enough to find a spot near the rail. The ornate 1907 room looks great from everywhere but up front is best for the fan-voted set."
           },
           {
-            "time": "Late",
-            "title": "Keep Going or Wind Down",
-            "detail": "The warehouse runs late, so pace yourself or bounce between this and the Goldie and Photek show at Public Works depending on where your ears want to be."
+            "time": "8:00 PM",
+            "title": "The Mother Hips Ultimate Setlist Show",
+            "detail": "Fan-voted set means the crowd knows every song called and sings accordingly. Anna Hillburg and The New Suburbans open. The vibe in this room on a Hipsmas Friday is warm and celebratory and exactly what a December Friday with your friends should feel like."
           }
         ]
       },
       {
         "tier": "$$$",
-        "badge": "The Splurge",
-        "est": "$200+ per person",
-        "title": "Drum and Bass Legends at Public Works",
-        "tagline": "Pre-game dinner, then Goldie and Photek at Public Works.",
+        "badge": "The Big Night",
+        "est": "$150-$200/person",
+        "title": "Sabo Open to Close",
+        "tagline": "Twenty years of Sol Selectas celebrated in a full open-to-close set at Public Works",
         "steps": [
           {
-            "time": "6:30 PM",
-            "title": "Dinner at Lucania in the Ferry Building",
-            "detail": "The new Southern Italian from the A16 team does all-day service until 10 PM at the Ferry Building - cocktails at the central bar, then share plates before heading to the show."
+            "time": "7:30 PM",
+            "title": "Dinner in the Mission",
+            "detail": "Public Works is in the Mission, so dinner options are plentiful and good. La Taqueria for something fast and affordable, or sit down somewhere on Valencia if the group wants a proper meal. Keep dinner under two hours so you have energy left."
           },
           {
-            "time": "8 PM",
-            "title": "Walk or Rideshare to Public Works",
-            "detail": "Public Works at 161 Erie Street in SoMa - get there early enough to claim your spot on the floor before it fills up."
+            "time": "9:00 PM",
+            "title": "Sabo at Public Works",
+            "detail": "Doors at 9, and this is an open-to-close night meaning Sabo plays the entire evening. Sol Selectas music is organic house and world-influenced, warm and hypnotic. The multipurpose Mission District space has a good bar and enough room that the group can find its own corner."
           },
           {
-            "time": "9 PM",
-            "title": "Metalheadz: Goldie and Photek with DRS",
-            "detail": "These two almost never share a stage and they are foundational to everything that came after them in drum and bass. DRS on the mic pushes it over the top."
+            "time": "1:00 AM",
+            "title": "Late late night",
+            "detail": "If the group has energy left, Halcyon runs until 4 AM and Monarch has late-night programming most Fridays. Or just stay at Public Works until Sabo finishes. The SET and Safra promoters tend to keep the energy up all the way through."
           }
         ]
       }
@@ -882,71 +921,71 @@
         "tier": "free",
         "badge": "The Free One",
         "est": "$0",
-        "title": "Light Festival and a Market",
-        "tagline": "Walk Let's Glow SF, then browse the Winter Vibe Art Fair.",
+        "title": "Pyramid Stroll",
+        "tagline": "Outdoor holiday market under the Transamerica Pyramid, free and easy",
         "steps": [
           {
-            "time": "11 AM",
-            "title": "SF Winter Vibe Art Fair at Pier 27",
-            "detail": "125 artists and makers at Pier 27 with Bay views - relaxed weekend browsing with enough variety to keep everyone interested. Good gift options for the holidays."
+            "time": "6:00 PM",
+            "title": "Nights of Wonder at Transamerica Redwood Park",
+            "detail": "The Pyramid of Light market is free Thursday through Sunday from 6-9 PM. The redwood park setting is calm and beautiful, and the glowing chalets and warm drinks make it very easy for parents to wander at their own pace. No tickets, no lines, just show up."
           },
           {
-            "time": "1 PM",
-            "title": "Ferry Building for Lunch",
-            "detail": "Lucania at the Ferry Building does all-day counter service and cocktails - or grab something from the marketplace vendors for a low-key meal."
+            "time": "7:00 PM",
+            "title": "Walk the Financial District to North Beach",
+            "detail": "A slow evening walk up Columbus from the Pyramid covers some of the most historic blocks in the city. Point out City Lights, Vesuvio, the architecture on Columbus. Easy conversation fodder."
           },
           {
-            "time": "5:30 PM",
-            "title": "Let's Glow SF - Final Weekend",
-            "detail": "The projection festival is free, family-friendly, and best appreciated at dusk when the light art really registers. Final weekend, so this is the last chance."
+            "time": "8:00 PM",
+            "title": "Dinner in North Beach",
+            "detail": "North Beach has Italian restaurants for every budget on Columbus and Green. Sit down for a proper dinner without rushing. The neighborhood is walkable and calm in the evening."
           }
         ]
       },
       {
         "tier": "$$",
-        "badge": "The Good One",
+        "badge": "The Classic Evening",
         "est": "$120-$160 for two",
-        "title": "Dickens Fair and Dinner",
-        "tagline": "Sunday at the Great Dickens Christmas Fair, then dinner in the neighborhood.",
+        "title": "Elf and Dinner",
+        "tagline": "San Francisco Symphony performs the Elf score live while the film plays at Davies Symphony Hall",
         "steps": [
           {
-            "time": "12 PM",
-            "title": "Great Dickens Christmas Fair at the Cow Palace",
-            "detail": "Sunday December 13 is a fair day this season. Victorian cosplay is encouraged, there are food vendors and entertainment throughout, and the whole thing runs in a genuinely immersive format."
+            "time": "5:30 PM",
+            "title": "Early dinner near Davies Symphony Hall",
+            "detail": "Zero Zero on Folsom is an easy walk from Davies, with Neapolitan pizza and a relaxed room. Book ahead for the Friday show, or walk in for a Saturday or Sunday matinee. Good time to settle in without rushing to the hall."
           },
           {
-            "time": "4 PM",
-            "title": "Head Back to the City",
-            "detail": "The Cow Palace is in Daly City - easy BART or drive back into SF with enough time for a relaxed dinner."
+            "time": "7:30 PM",
+            "title": "Elf in Concert at Davies Symphony Hall",
+            "detail": "The San Francisco Symphony performs John Debney's full score live while the movie plays on a big screen. Funny movie plus live orchestra is a combination that works for parents of most ages. From $49.50, with kids' tickets at half price if grandchildren are along."
           },
           {
-            "time": "6 PM",
-            "title": "Dinner at Rose Pizzeria in the Inner Richmond",
-            "detail": "Thin crust sourdough pizza, natural wines, low-key room. The Inner Richmond is calm on Sunday evenings and parking is easier than downtown."
+            "time": "9:30 PM",
+            "title": "Walk Hayes Valley",
+            "detail": "The neighborhood around Davies is pleasant at night and has good spots for a post-show coffee or dessert. Low-key way to end an evening without committing to anything else."
           }
         ]
       },
       {
         "tier": "$$$",
-        "badge": "The Splurge",
-        "est": "$250-$350 for two",
-        "title": "Broadway Night at Davies",
-        "tagline": "Dinner at Sutro Hall, then Bernadette Peters at Davies Symphony Hall.",
+        "badge": "The Special Occasion",
+        "est": "$200-$300 for two",
+        "title": "Sutro Hall Dinner",
+        "tagline": "The most exciting new restaurant opening of December in a truly beautiful space",
         "steps": [
           {
-            "time": "5:30 PM",
+            "time": "6:00 PM",
+            "title": "Cocktails at Sutro Hall bar",
+            "detail": "Arrive early enough to sit at the bar in the Art Deco Pacific Telephone Building before your table. Bar program by Trick Dog co-founder Scott Baird, so the cocktails are carefully made. Good time to look around at the building itself."
+          },
+          {
+            "time": "7:00 PM",
             "title": "Dinner at Sutro Hall",
-            "detail": "Eastern Mediterranean in the Art Deco Pacific Telephone Building - elegant without being stiff. The tableside baked Alaska is worth ordering. Reserve ahead on OpenTable."
+            "detail": "Eastern Mediterranean food through a California lens, served family-style for the table. Chef Michael Magallanes opened the former Michelin-starred Mourad in this same building. Order generously and let the kitchen pace the meal. Pastry by Liz Prueitt of Tartine Bakery."
           },
           {
-            "time": "7:30 PM",
-            "title": "Bernadette Peters at Davies Symphony Hall",
-            "detail": "Tuesday December 15, two Tony Awards, a full evening of show tunes at one of the best acoustic rooms in the city. The kind of performer who makes you understand why people love live theater."
-          },
-          {
-            "time": "10 PM",
-            "title": "Nightcap at Top of the Mark",
-            "detail": "The 19th-floor bar at the InterContinental Mark Hopkins - 360-degree city views and classic cocktails. The right way to end a proper evening out."
+            "time": "9:00 PM",
+            "title": "Walk SoMa to the Ferry Building",
+            "detail": "An evening walk from SoMa down to the waterfront is about 15 minutes. The Embarcadero at night is quiet and well-lit. Good way to end a special dinner with a conversation rather than rushing into the next thing."
           }
         ]
       }
